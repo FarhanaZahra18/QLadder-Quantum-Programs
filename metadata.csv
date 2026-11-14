@@ -3,4 +3,5 @@ L1-01,L1 Foundations,1.1 Qubits & measurement,Create and measure one qubit,A new
 L1-02,L1 Foundations,1.1 Qubits & measurement,Bit flip with X,X is the quantum NOT gate,1,Core,qiskit;pennylane;cirq,L1-01,double_x,yes,yes,yes,1,1,0
 L1-03,L1 Foundations,1.1 Qubits & measurement,Superposition with H,Equal superposition gives 50/50,1,Core,qiskit;pennylane;cirq,L1-02,wrong_angle,yes,yes,yes,1,1,0
 L1-04,L1 Foundations,1.1 Qubits & measurement,Shots and counts,Born rule from sampling,1,Core,qiskit;pennylane;cirq,L1-03,hardcoded_shots,yes,yes,yes,1,1,0
-L1-05,L1 Foundations,1.1 Qubits & measurement,Statevector vs sampling,Exact amplitudes vs counts,1,Core,qiskit;pennylane;cirq,L1-04,no_square,no,no,no,1,1,0
+L1-05,L1 Foundations,1.1 Qubits & measurement,Statevector vs sampling,Exact amplitudes vs counts,1,Core,qiskit;pennylane;cirq,L1-04,no_square,yes,yes,yes,1,1,0
+L1-06,L1 Foundations,1.2 Single-qubit gates,Pauli gates X Y Z,Bit and phase flips,1,Core,qiskit;pennylane;cirq,L1-05,x_is_z,no,no,no,1,1,0
