@@ -21,7 +21,7 @@ Start from \|x y⟩, then the same H + CNOT as L2-06:
 - **y** decides whether the qubits *agree* (Φ) or *disagree* (Ψ). You see this in normal Z counts.
 - **x** decides the *sign*. Φ+ and Φ− give **identical** Z counts; only the X basis tells them apart (the same idea as L1-05 and L1-12).
 
-Together, Z-basis and X-basis results identify all four. The four states are orthonormal, so they form a basis (the **Bell basis**), used in teleportation and superdense coding (L2-11, L2-12).
+Together, Z-basis and X-basis results identify all four. The four states are orthonormal, so they form a basis (the **Bell basis**), used in teleportation and superdense coding (L2-13, L2-14).
 
 ## Expected output
 ```
