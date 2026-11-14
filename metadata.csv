@@ -18,4 +18,5 @@ L2-03,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,CZ and controlled phas
 L2-04,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,SWAP gate,Exchange two qubits; SWAP = 3 CNOTs,2,Core,qiskit;pennylane;cirq,L2-02,same_direction_cnots,yes,yes,yes,3,3,3
 L2-05,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,Toffoli gate,Reversible AND (CCX),3,Core,qiskit;pennylane;cirq,L2-02,missing_control,yes,yes,yes,2,3,1
 L2-06,L2 Multi-qubit & entanglement,2.2 Entangled states,Bell state Phi+,Entanglement: correlated randomness,2,Core,qiskit;pennylane;cirq,L1-03;L2-02,h_on_target,yes,yes,yes,2,2,1
-L2-07,L2 Multi-qubit & entanglement,2.2 Entangled states,All four Bell states,Bell basis; X basis reveals the sign,2,Core,qiskit;pennylane;cirq,L2-06;L1-12,wrong_prep,no,no,no,3,4,1
+L2-07,L2 Multi-qubit & entanglement,2.2 Entangled states,All four Bell states,Bell basis; X basis reveals the sign,2,Core,qiskit;pennylane;cirq,L2-06;L1-12,wrong_prep,yes,yes,yes,3,4,1
+L2-08,L2 Multi-qubit & entanglement,2.2 Entangled states,GHZ state,Many-qubit entanglement,3,Core,qiskit;pennylane;cirq,L2-06,off_by_one,no,no,no,3,3,2
