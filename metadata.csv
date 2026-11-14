@@ -8,4 +8,5 @@ L1-06,L1 Foundations,1.2 Single-qubit gates,Pauli gates X Y Z,Bit and phase flip
 L1-07,L1 Foundations,1.2 Single-qubit gates,Phase gates S and T,Relative phase,1,Core,qiskit;pennylane;cirq,L1-06,s_not_sdg,yes,yes,yes,2,2,0
 L1-08,L1 Foundations,1.2 Single-qubit gates,Rotation gates RX RY RZ,Continuous rotations,1,Core,qiskit;pennylane;cirq,L1-07,degrees,yes,yes,yes,1,1,0
 L1-09,L1 Foundations,1.2 Single-qubit gates,Interference H phase H,Amplitudes add or cancel,1,Core,qiskit;pennylane;cirq,L1-07;L1-08,missing_second_h,yes,yes,yes,3,3,0
-L1-10,L1 Foundations,1.2 Single-qubit gates,Bloch sphere,Bloch vector from <X> <Y> <Z>,1,Core,qiskit;pennylane;cirq,L1-06;L1-08,axes_swapped,no,no,no,2,2,0
+L1-10,L1 Foundations,1.2 Single-qubit gates,Bloch sphere,Bloch vector from <X> <Y> <Z>,1,Core,qiskit;pennylane;cirq,L1-06;L1-08,axes_swapped,yes,yes,yes,2,2,0
+L1-11,L1 Foundations,1.3 Phase & bases,Global vs relative phase,Which phase is measurable,1,Core,qiskit;pennylane;cirq,L1-07;L1-10,exact_compare,no,no,no,1,1,0
