@@ -16,4 +16,5 @@ L2-01,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,Two-qubit register,Ten
 L2-02,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,CNOT truth table,Controlled flip (XOR),2,Core,qiskit;pennylane;cirq,L2-01,swapped_control_target,yes,yes,yes,2,2,1
 L2-03,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,CZ and controlled phase,Phase on |11>; CNOT = H CZ H,2,Core,qiskit;pennylane;cirq,L2-02;L1-07,cz_instead_of_cnot,yes,yes,yes,3,3,1
 L2-04,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,SWAP gate,Exchange two qubits; SWAP = 3 CNOTs,2,Core,qiskit;pennylane;cirq,L2-02,same_direction_cnots,yes,yes,yes,3,3,3
-L2-05,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,Toffoli gate,Reversible AND (CCX),3,Core,qiskit;pennylane;cirq,L2-02,missing_control,no,no,no,2,3,1
+L2-05,L2 Multi-qubit & entanglement,2.1 Multi-qubit gates,Toffoli gate,Reversible AND (CCX),3,Core,qiskit;pennylane;cirq,L2-02,missing_control,yes,yes,yes,2,3,1
+L2-06,L2 Multi-qubit & entanglement,2.2 Entangled states,Bell state Phi+,Entanglement: correlated randomness,2,Core,qiskit;pennylane;cirq,L1-03;L2-02,h_on_target,no,no,no,2,2,1
