@@ -6,4 +6,5 @@ L1-04,L1 Foundations,1.1 Qubits & measurement,Shots and counts,Born rule from sa
 L1-05,L1 Foundations,1.1 Qubits & measurement,Statevector vs sampling,Exact amplitudes vs counts,1,Core,qiskit;pennylane;cirq,L1-04,no_square,yes,yes,yes,1,1,0
 L1-06,L1 Foundations,1.2 Single-qubit gates,Pauli gates X Y Z,Bit and phase flips,1,Core,qiskit;pennylane;cirq,L1-05,x_is_z,yes,yes,yes,1,1,0
 L1-07,L1 Foundations,1.2 Single-qubit gates,Phase gates S and T,Relative phase,1,Core,qiskit;pennylane;cirq,L1-06,s_not_sdg,yes,yes,yes,2,2,0
-L1-08,L1 Foundations,1.2 Single-qubit gates,Rotation gates RX RY RZ,Continuous rotations,1,Core,qiskit;pennylane;cirq,L1-07,degrees,no,no,no,1,1,0
+L1-08,L1 Foundations,1.2 Single-qubit gates,Rotation gates RX RY RZ,Continuous rotations,1,Core,qiskit;pennylane;cirq,L1-07,degrees,yes,yes,yes,1,1,0
+L1-09,L1 Foundations,1.2 Single-qubit gates,Interference H phase H,Amplitudes add or cancel,1,Core,qiskit;pennylane;cirq,L1-07;L1-08,missing_second_h,no,no,no,3,3,0
