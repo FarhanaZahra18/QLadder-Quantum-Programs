@@ -16,7 +16,8 @@ levels/
       buggy/              # same program with one seeded bug
       test_L1_01.py       # checks correct versions pass AND buggy versions are caught
       README.md           # concept, expected output, exercise, notes
-tools/metrics.py          # depth, gate count, two-qubit gates
+tools/metrics.py          # depth, gate count, multi-qubit gates
+tools/fill_readme.py      # writes a program README with its real output
 metadata.csv              # one row per program
 ```
 Files are named `qiskit_impl.py` (not `qiskit.py`) so they don't hide the real library on import.
