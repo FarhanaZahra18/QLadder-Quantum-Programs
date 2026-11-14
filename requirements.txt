@@ -1,0 +1,8 @@
+# Pinned versions: tested together on 14 Nov 2026. Do not upgrade mid-release.
+qiskit==2.6.2
+qiskit-aer==0.18.2
+pennylane==0.45.1
+cirq==1.7.0
+numpy==2.5.4
+matplotlib==3.11.2
+pytest==9.2.0

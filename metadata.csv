@@ -1,0 +1,5 @@
+id,level,subset,program,concept,qubits,priority,frameworks,prerequisites,buggy_variant,verified_qiskit,verified_pennylane,verified_cirq,depth,gate_count,two_qubit_gates
+L1-01,L1 Foundations,1.1 Qubits & measurement,Create and measure one qubit,A new qubit starts in |0>,1,Core,qiskit;pennylane;cirq,,stray_x,yes,yes,yes,0,0,0
+L1-02,L1 Foundations,1.1 Qubits & measurement,Bit flip with X,X is the quantum NOT gate,1,Core,qiskit;pennylane;cirq,L1-01,double_x,yes,yes,yes,1,1,0
+L1-03,L1 Foundations,1.1 Qubits & measurement,Superposition with H,Equal superposition gives 50/50,1,Core,qiskit;pennylane;cirq,L1-02,wrong_angle,yes,yes,yes,1,1,0
+L1-04,L1 Foundations,1.1 Qubits & measurement,Shots and counts,Born rule from sampling,1,Core,qiskit;pennylane;cirq,L1-03,hardcoded_shots,no,no,no,1,1,0
