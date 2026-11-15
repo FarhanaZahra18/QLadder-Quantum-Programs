@@ -30,4 +30,5 @@ L2-15,L2 Multi-qubit & entanglement,2.3 Protocols,Entanglement swapping,Entangle
 L2-16,L2 Multi-qubit & entanglement,2.3 Protocols,BB84 key distribution,QKD; eavesdropper causes ~25% errors,1,Core,qiskit;pennylane;cirq,L1-12;L2-12,no_sifting,yes,yes,yes,4,3,0
 L2-17,L2 Multi-qubit & entanglement,2.3 Protocols,E91 (Ekert) protocol,Entanglement-based QKD secured by CHSH,2,Core,qiskit;pennylane;cirq,L2-06;L2-16,wrong_angles,yes,yes,yes,3,4,1
 L2-18,L2 Multi-qubit & entanglement,2.3 Protocols,CHSH inequality test,Beat the classical limit S<=2,2,Core,qiskit;pennylane;cirq,L2-06;L1-08,wrong_angle_set,yes,yes,yes,3,4,1
-L2-19,L2 Multi-qubit & entanglement,2.3 Protocols,GHZ game (Mermin),Entanglement wins 100% vs 75% classical,3,Core,qiskit;pennylane;cirq,L2-08;L1-12,inverted_basis_choice,no,no,no,5,8,2
+L2-19,L2 Multi-qubit & entanglement,2.3 Protocols,GHZ game (Mermin),Entanglement wins 100% vs 75% classical,3,Core,qiskit;pennylane;cirq,L2-08;L1-12,inverted_basis_choice,yes,yes,yes,5,8,2
+L3-01,L3 Circuit techniques,3.1 Core tricks,Phase kickback,Eigenstate target kicks phase to control,2,Core,qiskit;pennylane;cirq,L2-03;L1-09,target_not_minus,no,no,no,3,4,1
