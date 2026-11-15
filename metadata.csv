@@ -41,4 +41,5 @@ L3-07,L3 Circuit techniques,3.1 Core tricks,Hadamard test,Estimate <psi|U|psi> v
 L3-08,L3 Circuit techniques,3.2 Arithmetic & data,Quantum half/full adder,Reversible addition with Toffoli and CNOT,6,Core,qiskit;pennylane;cirq,L2-05;L2-02;L3-03,carry_gate_order_swapped,yes,yes,yes,6,10,7
 L3-09,L3 Circuit techniques,3.2 Arithmetic & data,Basis/angle/amplitude encoding,Load classical data into qubits three ways,3,Core,qiskit;pennylane;cirq,L1-02;L1-08;L3-06,last_feature_dropped,yes,yes,yes,1,3,0
 L3-10,L3 Circuit techniques,3.2 Arithmetic & data,Arbitrary state preparation,Controlled-RY tree builds any real-amplitude state,2,Core,qiskit;pennylane;cirq,L3-09;L3-02;L1-08,signs_dropped,yes,yes,yes,3,3,2
-L3-11,L3 Circuit techniques,3.3 Control flow,Parameterised circuits,Bind symbolic angles and get parameter-shift gradients,1,Core,qiskit;pennylane;cirq,L1-08;L1-10,parameters_swapped,no,no,no,2,2,0
+L3-11,L3 Circuit techniques,3.3 Control flow,Parameterised circuits,Bind symbolic angles and get parameter-shift gradients,1,Core,qiskit;pennylane;cirq,L1-08;L1-10,parameters_swapped,yes,yes,yes,2,2,0
+L3-12,L3 Circuit techniques,3.3 Control flow,Mid-circuit measurement + feed-forward,Measure mid-run and condition gates (active reset and copy),2,Core,qiskit;pennylane;cirq,L2-13;L1-08;L1-04,condition_reads_wrong_bit,no,no,no,3,2,1
