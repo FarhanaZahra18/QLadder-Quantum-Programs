@@ -46,4 +46,5 @@ L3-12,L3 Circuit techniques,3.3 Control flow,Mid-circuit measurement + feed-forw
 L4-01,L4 Oracle algorithms,4.1 Query algorithms,Deutsch,Constant vs balanced with one oracle query,2,Core,qiskit;pennylane;cirq,L3-01,oracle_input_not_restored,yes,yes,yes,6,7,1
 L4-02,L4 Oracle algorithms,4.1 Query algorithms,Deutsch-Jozsa,Constant vs balanced on n bits with one query,4,Core,qiskit;pennylane;cirq,L4-01,missing_final_h_layer,yes,yes,yes,5,10,2
 L4-03,L4 Oracle algorithms,4.1 Query algorithms,Bernstein-Vazirani,Find a hidden bitstring with one query,5,Core,qiskit;pennylane;cirq,L4-02,secret_reversed,yes,yes,yes,6,13,3
-L4-04,L4 Oracle algorithms,4.1 Query algorithms,Simon's algorithm,Hidden XOR period via sampling + GF(2) solve,6,Core,qiskit;pennylane;cirq,L4-03,dot_product_not_mod2,no,no,no,5,11,5
+L4-04,L4 Oracle algorithms,4.1 Query algorithms,Simon's algorithm,Hidden XOR period via sampling + GF(2) solve,6,Core,qiskit;pennylane;cirq,L4-03,dot_product_not_mod2,yes,yes,yes,5,11,5
+L4-05,L4 Oracle algorithms,4.2 Search,Grover 2 qubits,Oracle marks and diffusion amplifies: 1 iteration finds 1 of 4,2,Core,qiskit;pennylane;cirq,L3-02;L2-03,diffusion_missing_h,no,no,no,9,14,2
