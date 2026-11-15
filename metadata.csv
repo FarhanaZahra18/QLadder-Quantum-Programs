@@ -43,3 +43,4 @@ L3-09,L3 Circuit techniques,3.2 Arithmetic & data,Basis/angle/amplitude encoding
 L3-10,L3 Circuit techniques,3.2 Arithmetic & data,Arbitrary state preparation,Controlled-RY tree builds any real-amplitude state,2,Core,qiskit;pennylane;cirq,L3-09;L3-02;L1-08,signs_dropped,yes,yes,yes,3,3,2
 L3-11,L3 Circuit techniques,3.3 Control flow,Parameterised circuits,Bind symbolic angles and get parameter-shift gradients,1,Core,qiskit;pennylane;cirq,L1-08;L1-10,parameters_swapped,yes,yes,yes,2,2,0
 L3-12,L3 Circuit techniques,3.3 Control flow,Mid-circuit measurement + feed-forward,Measure mid-run and condition gates (active reset and copy),2,Core,qiskit;pennylane;cirq,L2-13;L1-08;L1-04,condition_reads_wrong_bit,yes,yes,yes,3,2,1
+L4-01,L4 Oracle algorithms,4.1 Query algorithms,Deutsch,Constant vs balanced with one oracle query,2,Core,qiskit;pennylane;cirq,L3-01,oracle_input_not_restored,no,no,no,6,7,1
