@@ -51,4 +51,5 @@ L4-05,L4 Oracle algorithms,4.2 Search,Grover 2 qubits,Oracle marks and diffusion
 L4-06,L4 Oracle algorithms,4.2 Search,Grover 3 qubits,Optimal iterations from N and M (success peaks then falls),3,Core,qiskit;pennylane;cirq,L4-05,iterations_ignore_marked_count,yes,yes,yes,21,43,4
 L4-07,L4 Oracle algorithms,4.2 Search,Amplitude amplification,Grover generalised to any start state A|0>,3,Core,qiskit;pennylane;cirq,L4-06,reflection_about_uniform_state,yes,yes,yes,11,21,2
 L4-08,L4 Oracle algorithms,4.3 Quantum walks,Discrete-time quantum walk,Coin + shift on a cycle spreads like t not sqrt(t),5,Core,qiskit;pennylane;cirq,L2-02;L3-02;L3-08,coin_only_first_step,yes,yes,yes,35,36,24
-L5-01,L5 Fourier-based algorithms,5.1 Fourier transform,Quantum Fourier Transform,DFT on amplitudes from H + controlled phases + swaps,3,Core,qiskit;pennylane;cirq,L2-03;L2-04,missing_final_swaps,no,no,no,6,7,4
+L5-01,L5 Fourier-based algorithms,5.1 Fourier transform,Quantum Fourier Transform,DFT on amplitudes from H + controlled phases + swaps,3,Core,qiskit;pennylane;cirq,L2-03;L2-04,missing_final_swaps,yes,yes,yes,6,7,4
+L5-02,L5 Fourier-based algorithms,5.1 Fourier transform,Inverse QFT,Reverse gates and negate angles to read out a phase,3,Core,qiskit;pennylane;cirq,L5-01,angles_not_negated,no,no,no,6,7,4
