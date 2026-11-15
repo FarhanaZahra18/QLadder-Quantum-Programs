@@ -25,4 +25,5 @@ L2-10,L2 Multi-qubit & entanglement,2.2 Entangled states,Bell basis measurement,
 L2-11,L2 Multi-qubit & entanglement,2.2 Entangled states,Partial trace of a Bell state,Reduced density matrix; halves are mixed,2,Core,qiskit;pennylane;cirq,L2-06;L1-10,wrong_qubit_traced,yes,yes,yes,2,2,1
 L2-12,L2 Multi-qubit & entanglement,2.2 Entangled states,No-cloning demo,Unknown states cannot be copied,2,Core,qiskit;pennylane;cirq,L2-02;L2-06,weak_copy_check,yes,yes,yes,2,2,1
 L2-13,L2 Multi-qubit & entanglement,2.3 Protocols,Quantum teleportation,Bell pair + 2 classical bits move a state,3,Core,qiskit;pennylane;cirq,L2-10;L2-12;L1-12,swapped_corrections,yes,yes,yes,11,10,2
-L2-14,L2 Multi-qubit & entanglement,2.3 Protocols,Superdense coding,2 classical bits with 1 qubit,2,Core,qiskit;pennylane;cirq,L2-07;L2-10,swapped_encoding,no,no,no,6,6,2
+L2-14,L2 Multi-qubit & entanglement,2.3 Protocols,Superdense coding,2 classical bits with 1 qubit,2,Core,qiskit;pennylane;cirq,L2-07;L2-10,swapped_encoding,yes,yes,yes,6,6,2
+L2-15,L2 Multi-qubit & entanglement,2.3 Protocols,Entanglement swapping,Entangle qubits that never met,4,Core,qiskit;pennylane;cirq,L2-13,wrong_pair,no,no,no,9,10,4
