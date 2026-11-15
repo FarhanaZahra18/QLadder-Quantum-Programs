@@ -33,4 +33,5 @@ L2-18,L2 Multi-qubit & entanglement,2.3 Protocols,CHSH inequality test,Beat the 
 L2-19,L2 Multi-qubit & entanglement,2.3 Protocols,GHZ game (Mermin),Entanglement wins 100% vs 75% classical,3,Core,qiskit;pennylane;cirq,L2-08;L1-12,inverted_basis_choice,yes,yes,yes,5,8,2
 L3-01,L3 Circuit techniques,3.1 Core tricks,Phase kickback,Eigenstate target kicks phase to control,2,Core,qiskit;pennylane;cirq,L2-03;L1-09,target_not_minus,yes,yes,yes,3,4,1
 L3-02,L3 Circuit techniques,3.1 Core tricks,Multi-controlled gates,X fires only on one exact control pattern,4,Core,qiskit;pennylane;cirq,L2-05;L2-02,wrong_control_order,yes,yes,yes,2,3,1
-L3-03,L3 Circuit techniques,3.1 Core tricks,Uncomputation,Compute-copy-uncompute keeps the ancilla clean,4,Core,qiskit;pennylane;cirq,L2-05;L2-11,missing_uncompute,no,no,no,4,5,3
+L3-03,L3 Circuit techniques,3.1 Core tricks,Uncomputation,Compute-copy-uncompute keeps the ancilla clean,4,Core,qiskit;pennylane;cirq,L2-05;L2-11,missing_uncompute,yes,yes,yes,4,5,3
+L3-04,L3 Circuit techniques,3.1 Core tricks,Universal gate set,Build any gate from H T Tdg CNOT (exact or approximate),3,Core,qiskit;pennylane;cirq,L1-07;L2-05;L1-11,t_instead_of_tdg,no,no,no,11,15,6
