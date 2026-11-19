@@ -1,0 +1,16 @@
+{
+  "backend": "ibm_kingston",
+  "job_id": "dbvmf65s2omc73884ov0",
+  "shots": 1024,
+  "date_utc": "2026-11-19 21:18",
+  "physical_qubits": [
+    0,
+    1
+  ],
+  "counts": {
+    "00": 505,
+    "10": 12,
+    "01": 6,
+    "11": 501
+  }
+}

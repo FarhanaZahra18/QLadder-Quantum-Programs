@@ -88,4 +88,5 @@ L7-05,L7 Noise & hardware,7.1 Noise,Readout error,Asymmetric readout channel wit
 L7-06,L7 Noise & hardware,7.2 Compilation,Transpile to native gates,Native gate sets and routing on a line device,3,Core,qiskit;pennylane;cirq,L3-04,coupling_map_ignored,yes,yes,yes,3,4,2
 L7-07,L7 Noise & hardware,7.2 Compilation,Qubit mapping and routing,Greedy SWAP insertion and layout tracking on a 4-qubit line,4,Core,qiskit;pennylane;cirq,L7-06,swap_on_non_neighbours,yes,yes,yes,4,6,3
 L7-08,L7 Noise & hardware,7.2 Compilation,Circuit depth and optimisation,Depth width and size before and after cancelling redundant gates,3,Core,qiskit;pennylane;cirq,L7-07,width_counted_as_depth,yes,yes,yes,7,11,3
-L7-09,L7 Noise & hardware,7.2 Compilation,Circuit cutting,Wire cut into 2- and 3-qubit fragments recombined with Pauli weights,4,Optional,qiskit;pennylane;cirq,L7-08,recombination_weight_halved,no,no,no,5,6,3
+L7-09,L7 Noise & hardware,7.2 Compilation,Circuit cutting,Wire cut into 2- and 3-qubit fragments recombined with Pauli weights,4,Optional,qiskit;pennylane;cirq,L7-08,recombination_weight_halved,yes,yes,yes,5,6,3
+L7-10,L7 Noise & hardware,7.3 Devices & benchmarking,Run on IBM hardware,Bell circuit run once on a real IBM QPU with saved counts compared offline,2,Core,qiskit;pennylane;cirq,L7-09,missing_cnot,no,no,no,2,2,1
