@@ -84,4 +84,5 @@ L7-01,L7 Noise & hardware,7.1 Noise,Pure vs mixed states,Density matrices from p
 L7-02,L7 Noise & hardware,7.1 Noise,Noise channels,Bit flip and phase flip and depolarising as Kraus operators checked against built-in channels,1,Core,qiskit;pennylane;cirq,L7-01,probabilities_not_summing_to_one,yes,yes,yes,1,1,0
 L7-03,L7 Noise & hardware,7.1 Noise,T1 and T2 decay,Amplitude and phase damping with T1 and Ramsey experiments and fitted decay times,1,Core,qiskit;pennylane;cirq,L7-02,dephasing_ignores_t1,yes,yes,yes,3,3,0
 L7-04,L7 Noise & hardware,7.1 Noise,Coherent vs incoherent errors,Repeated over-rotation versus bit flip with the same one-gate error and a growth-exponent classifier,1,Core,qiskit;pennylane;cirq,L7-03,coherent_error_labelled_random,yes,yes,yes,8,8,0
-L7-05,L7 Noise & hardware,7.1 Noise,Readout error,Asymmetric readout channel with calibration-matrix mitigation on 2 qubits,2,Core,qiskit;pennylane;cirq,L7-04,flip_probs_swapped,no,no,no,2,2,1
+L7-05,L7 Noise & hardware,7.1 Noise,Readout error,Asymmetric readout channel with calibration-matrix mitigation on 2 qubits,2,Core,qiskit;pennylane;cirq,L7-04,flip_probs_swapped,yes,yes,yes,2,2,1
+L7-06,L7 Noise & hardware,7.2 Compilation,Transpile to native gates,Native gate sets and routing on a line device,3,Core,qiskit;pennylane;cirq,L3-04,coupling_map_ignored,no,no,no,3,4,2
