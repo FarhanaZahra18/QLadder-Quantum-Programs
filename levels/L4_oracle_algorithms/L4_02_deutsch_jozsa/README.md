@@ -55,6 +55,24 @@ x0_xor_x1x2  | balanced  |   0.00 | balanced | {'100': 0.25, '101': 0.25, '110':
 python levels/L4_oracle_algorithms/L4_02_deutsch_jozsa/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 6 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L4_02_hardware.py`.
+
+| Function | P(000) | Answer | Truth |
+|---|---|---|---|
+| const0 | 0.981 | constant | constant |
+| const1 | 0.978 | constant | constant |
+| parity_100 | 0.018 | balanced | balanced |
+| parity_011 | 0.007 | balanced | balanced |
+| parity_111 | 0.003 | balanced | balanced |
+| x0_xor_x1x2 | 0.062 | balanced | balanced |
+
+All six correct with one query. x0 XOR (x1 AND x2) is the least clean, because its Toffoli becomes several two-qubit gates.
+
+```
+python levels/L4_oracle_algorithms/L4_02_deutsch_jozsa/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

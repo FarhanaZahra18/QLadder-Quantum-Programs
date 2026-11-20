@@ -54,6 +54,26 @@ incoherent: growth exponent 0.97 -> classified as incoherent
 python levels/L7_noise_hardware/L7_04_coherent_vs_incoherent/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 18 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_04_hardware.py`.
+
+| N | Coherent excess infidelity | Incoherent excess infidelity | Device's own error |
+|---|---|---|---|
+| 1 | 0.008 | 0.010 | 0.013 |
+| 2 | 0.035 | 0.019 | 0.012 |
+| 4 | 0.144 | 0.038 | 0.014 |
+| 8 | 0.463 | 0.072 | 0.012 |
+| 16 | 0.961 | 0.132 | 0.021 |
+| 32 | 0.000 | 0.219 | 0.040 |
+
+Growth exponent (N = 1-8): coherent **1.96** (≈ 2), incoherent **0.96** (≈ 1).
+
+The coherent error wraps around at N = 32 (sin² of a full turn), as in the model.
+
+```
+python levels/L7_noise_hardware/L7_04_coherent_vs_incoherent/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

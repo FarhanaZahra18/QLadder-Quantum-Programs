@@ -25,7 +25,7 @@ def test_calibration_matrix_is_sensible():
 def test_mitigation_helps(state):
     r = hwp.analyse(RUN)[0][state]
     assert r["mitigated distance"] <= r["raw distance"] + 0.005
-    assert sum(r["mitigated"]) == pytest.approx(1.0)
+    assert sum(r["mitigated"]) == pytest.approx(1.0, abs=1e-3)          # values are rounded to 4 decimals
 
 
 @needs_run

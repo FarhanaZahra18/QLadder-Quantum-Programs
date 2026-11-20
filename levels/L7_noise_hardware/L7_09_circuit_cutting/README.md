@@ -49,6 +49,21 @@ uncut result <Z0 Z3>: -0.818782
 python levels/L7_noise_hardware/L7_09_circuit_cutting/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 8 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_09_hardware.py`.
+
+|  | ⟨Z0 Z3⟩ |
+|---|---|
+| from the two fragments (cut) | -0.752 |
+| uncut circuit | -0.754 |
+| ideal | -0.819 |
+
+Cutting reproduces the uncut result on the same device. Both are pulled towards 0 by noise.
+
+```
+python levels/L7_noise_hardware/L7_09_circuit_cutting/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

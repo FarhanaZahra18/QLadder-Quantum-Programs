@@ -53,6 +53,20 @@ same unitary: True
 python levels/L7_noise_hardware/L7_08_depth_optimisation/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 2 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_08_hardware.py`.
+
+| Circuit | Compiled depth | CZ gates | Distance from ideal |
+|---|---|---|---|
+| before | 24 | 3 | 0.023 |
+| after | 11 | 1 | 0.014 |
+
+Compiled with optimization level 0, so IBM's compiler kept the redundant gates. The optimised circuit is shorter and closer to ideal.
+
+```
+python levels/L7_noise_hardware/L7_08_depth_optimisation/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

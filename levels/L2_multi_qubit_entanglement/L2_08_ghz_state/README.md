@@ -40,6 +40,20 @@ GHZ-5 counts: {'11111': 497, '00000': 503}   <- only all-0 or all-1
 python levels/L2_multi_qubit_entanglement/L2_08_ghz_state/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 2 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L2_08_hardware.py`.
+
+| State | P(all 0) | P(all 1) | P(all equal) | Distance from ideal |
+|---|---|---|---|---|
+| GHZ-3 | 0.490 | 0.471 | 0.961 | 0.039 |
+| GHZ-5 | 0.474 | 0.461 | 0.935 | 0.065 |
+
+GHZ-5 needs 4 CNOTs instead of 2, so it is noisier.
+
+```
+python levels/L2_multi_qubit_entanglement/L2_08_ghz_state/hardware.py
+```
+
 ## Framework differences
 All three use the same loop. Cirq's `format(k, f"0{n}b")` pads the bitstring to n digits (otherwise "000" would print as "0").
 

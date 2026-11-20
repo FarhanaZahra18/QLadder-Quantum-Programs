@@ -57,6 +57,26 @@ ry    | [0.578 0.103 0.27  0.048] | [0.5846 0.1085 0.2589 0.048 ]  | [0.5779 0.1
 python levels/L7_noise_hardware/L7_05_readout_error/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 7 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_05_hardware.py`.
+
+| Qubit | P(read 1 | 0) | P(read 0 | 1) |
+|---|---|---|
+| q0 | 0.010 | 0.014 |
+| q1 | 0.000 | 0.019 |
+
+| State | Distance from ideal, raw | After mitigation |
+|---|---|---|
+| bell | 0.024 | 0.009 |
+| 01 | 0.033 | 0.002 |
+| ry | 0.010 | 0.014 |
+
+Mitigation fixes readout only. For the RY state, gate errors remain and mitigation does not help (it can even add shot noise).
+
+```
+python levels/L7_noise_hardware/L7_05_readout_error/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

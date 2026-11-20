@@ -45,6 +45,19 @@ python levels/L2_multi_qubit_entanglement/L2_18_chsh_inequality/qiskit_impl.py
 python levels/L2_multi_qubit_entanglement/L2_18_chsh_inequality/plot_chsh.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 4 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L2_18_hardware.py`.
+
+| E(a,b) | E(a,b') | E(a',b) | E(a',b') | S | Classical limit | Quantum maximum |
+|---|---|---|---|---|---|---|
+| 0.682 | -0.650 | 0.674 | 0.660 | **2.666** | 2 | 2.828 |
+
+S is well above 2: the real device violates the CHSH inequality. Noise keeps it below 2√2.
+
+```
+python levels/L2_multi_qubit_entanglement/L2_18_chsh_inequality/hardware.py
+```
+
 ## Framework differences: exact expectation values
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

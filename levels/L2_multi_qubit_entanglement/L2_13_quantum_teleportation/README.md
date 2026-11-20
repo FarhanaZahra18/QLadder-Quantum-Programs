@@ -54,6 +54,23 @@ teleport RY(2.20) P(-1.30):  Bob's check {'0': 1000}   Alice's bits m0m1 {'11': 
 python levels/L2_multi_qubit_entanglement/L2_13_quantum_teleportation/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 5 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L2_13_hardware.py`.
+
+| Teleported state | P(Bob reads 0) after undoing it | Alice's bits: max deviation from 1/4 |
+|---|---|---|
+| zero | 0.960 | 0.012 |
+| one | 0.957 | 0.013 |
+| plus | 0.959 | 0.014 |
+| generic | 0.963 | 0.026 |
+| generic2 | 0.955 | 0.007 |
+
+Real mid-circuit measurements with classical feed-forward. Ideal: 1 and 0. The ~4 % loss comes mostly from the mid-circuit measurements.
+
+```
+python levels/L2_multi_qubit_entanglement/L2_13_quantum_teleportation/hardware.py
+```
+
 ## Framework differences: mid-circuit measurement and classical control
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

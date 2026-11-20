@@ -45,6 +45,22 @@ marked | P(success) after 0, 1, 2, 3 iterations | 1000 shots, 1 iteration
 python levels/L4_oracle_algorithms/L4_05_grover_2_qubits/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 4 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L4_05_hardware.py`.
+
+| Marked | Most frequent result | P(marked) |
+|---|---|---|
+| 00 | 00 | 0.975 |
+| 01 | 01 | 0.954 |
+| 10 | 10 | 0.977 |
+| 11 | 11 | 0.960 |
+
+Ideal: P(marked) = 1 after one iteration.
+
+```
+python levels/L4_oracle_algorithms/L4_05_grover_2_qubits/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

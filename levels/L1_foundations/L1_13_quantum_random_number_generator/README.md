@@ -37,6 +37,21 @@ No seed, changes every run: [3, 4, 3, 4, 6, 4, 1, 5, 5, 2]
 python levels/L1_foundations/L1_13_quantum_random_number_generator/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 1 circuit × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L1_13_hardware.py`.
+
+| Check | Real device | Ideal |
+|---|---|---|
+| largest deviation of an outcome from 1/8 | 1.0 % | 0 |
+| P(1) per qubit q0, q1, q2 | 0.503, 0.510, 0.495 | 0.5 each |
+| dice faces 1-6 | 0.167, 0.154, 0.176, 0.169, 0.166, 0.168 | 0.167 each |
+
+The bits come from real quantum measurements. Small deviations are shot noise plus a slight readout bias.
+
+```
+python levels/L1_foundations/L1_13_quantum_random_number_generator/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

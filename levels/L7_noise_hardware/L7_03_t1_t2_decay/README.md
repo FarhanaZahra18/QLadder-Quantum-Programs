@@ -52,6 +52,30 @@ T1 = 50, T2 = 120: T2 > 2 T1 is unphysical
 python levels/L7_noise_hardware/L7_03_t1_t2_decay/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 14 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_03_hardware.py`.
+
+| Wait (µs) | T1 experiment P(1) | Echo P(0) |
+|---|---|---|
+| 0 | 0.985 | 0.984 |
+| 25 | 0.550 | 0.697 |
+| 50 | 0.553 | 0.728 |
+| 100 | 0.367 | 0.746 |
+| 200 | 0.189 | 0.638 |
+| 300 | 0.111 | 0.590 |
+| 400 | 0.061 | 0.548 |
+
+|  | Fitted here | IBM calibration |
+|---|---|---|
+| T1 (µs) | 155 | 220 |
+| T2 (µs) | 214 | 287 |
+
+Physical qubit 0. Real qubits drift: the fit and IBM's calibration (made at another time) agree only roughly, and the early points scatter more than the model predicts.
+
+```
+python levels/L7_noise_hardware/L7_03_t1_t2_decay/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

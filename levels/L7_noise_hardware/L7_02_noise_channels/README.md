@@ -49,6 +49,22 @@ error rate (bit flip on |0>, read 1): {0.0: 0.0, 0.1: 0.1, 0.25: 0.25, 0.5: 0.5}
 python levels/L7_noise_hardware/L7_02_noise_channels/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 12 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_02_hardware.py`.
+
+| Channel | Bloch vector from real runs | Model: shrink factors × measured 'before' |
+|---|---|---|
+| before (no channel) | (0.66, 0.55, 0.43) | (0.68, 0.57, 0.45) ideal |
+| bit_flip, p = 0.25 | (0.66, 0.27, 0.21) | (0.66, 0.27, 0.21) |
+| phase_flip, p = 0.25 | (0.33, 0.26, 0.43) | (0.33, 0.27, 0.43) |
+| depolarising, p = 0.25 | (0.43, 0.36, 0.29) | (0.44, 0.37, 0.28) |
+
+Each channel = real runs with I, X, Y or Z applied, mixed with the channel's probabilities.
+
+```
+python levels/L7_noise_hardware/L7_02_noise_channels/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

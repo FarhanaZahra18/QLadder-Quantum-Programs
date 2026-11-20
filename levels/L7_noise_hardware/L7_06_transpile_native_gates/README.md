@@ -49,6 +49,19 @@ same operation as the program (layout undone): True
 python levels/L7_noise_hardware/L7_06_transpile_native_gates/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 1 circuit × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_06_hardware.py`.
+
+| Compiled gates | Depth | Physical qubits | Distance from ideal |
+|---|---|---|---|
+| rz 25, sx 21, cz 10, measure 3 | 41 | [149, 148, 150] | 0.031 |
+
+IBM Heron's native two-qubit gate is CZ, not CX.
+
+```
+python levels/L7_noise_hardware/L7_06_transpile_native_gates/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

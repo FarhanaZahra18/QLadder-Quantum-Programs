@@ -43,6 +43,19 @@ Concurrence: 1.0   (1 = maximally entangled)
 python levels/L2_multi_qubit_entanglement/L2_06_bell_state/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 1 circuit × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L2_06_hardware.py`.
+
+| P(00) | P(11) | P(01) + P(10) | <ZZ> | Distance from ideal |
+|---|---|---|---|---|
+| 0.500 | 0.480 | 0.020 | 0.961 | 0.020 |
+
+About 2 % of shots disagree (01 or 10): gate and readout errors. Ideal: 0.5, 0.5, 0, 1, 0.
+
+```
+python levels/L2_multi_qubit_entanglement/L2_06_bell_state/hardware.py
+```
+
 ## Framework differences
 Same two gates everywhere: Qiskit `qc.h(0); qc.cx(0, 1)`, PennyLane `qml.Hadamard(0); qml.CNOT([0, 1])`, Cirq `cirq.H(q0), cirq.CNOT(q0, q1)`.
 For \|Φ+⟩ bit order doesn't change the counts (00 and 11 read the same both ways), but it does for the other Bell states (L2-07).

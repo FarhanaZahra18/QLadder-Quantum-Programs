@@ -48,6 +48,23 @@ secret | counts (100 shots) | recovered | queries: classical vs quantum
 python levels/L4_oracle_algorithms/L4_03_bernstein_vazirani/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 5 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L4_03_hardware.py`.
+
+| Secret | Most frequent result | P(secret) |
+|---|---|---|
+| 1 | 1 | 0.981 |
+| 10 | 10 | 0.977 |
+| 110 | 110 | 0.903 |
+| 1101 | 1101 | 0.885 |
+| 10011 | 10011 | 0.872 |
+
+Every secret recovered in one query. Longer secrets use more CNOTs, so P(secret) drops.
+
+```
+python levels/L4_oracle_algorithms/L4_03_bernstein_vazirani/hardware.py
+```
+
 ## Framework differences
 | Reading the result | Order of the bits | What to do |
 |---|---|---|

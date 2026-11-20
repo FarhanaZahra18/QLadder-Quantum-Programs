@@ -60,6 +60,21 @@ routed = layout permutation x program: True
 python levels/L7_noise_hardware/L7_07_qubit_routing/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 2 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_07_hardware.py`.
+
+|  | Distance from ideal | CZ gates after IBM's compiler |
+|---|---|---|
+| original program | 0.027 | 3 |
+| our routed circuit, relabelled | 0.036 | 15 |
+| our routed circuit, NOT relabelled | 0.492 | 15 |
+
+Forgetting the final layout gives a wrong answer on real hardware too. IBM's compiler placed the original program on qubits that needed no SWAPs at all (3 CZ), while our line router added 12 extra CZ: choosing a good layout can matter more than routing.
+
+```
+python levels/L7_noise_hardware/L7_07_qubit_routing/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

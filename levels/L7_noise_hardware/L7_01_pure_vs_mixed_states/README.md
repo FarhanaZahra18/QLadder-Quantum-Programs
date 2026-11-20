@@ -62,6 +62,27 @@ rho for |0>,|1> 50/50:
 python levels/L7_noise_hardware/L7_01_pure_vs_mixed_states/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc03mf5hdvas73bitap0`, 24 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_01_hardware.py`.
+
+| State | Bloch vector (measured) | Ideal | Purity | Ideal purity |
+|---|---|---|---|---|
+| pure0 | (-0.01, -0.01, 0.98) | (0.00, 0.00, 1.00) | 0.977 | 1.000 |
+| pure1 | (0.97, -0.01, 0.01) | (1.00, 0.00, 0.00) | 0.974 | 1.000 |
+| pure2 | (0.65, 0.54, 0.46) | (0.68, 0.57, 0.45) | 0.960 | 1.000 |
+| pure3 | (-0.01, 0.00, -0.97) | (0.00, 0.00, -1.00) | 0.971 | 1.000 |
+| reduced0 | (-0.02, 0.01, 0.98) | (0.00, 0.00, 1.00) | 0.977 | 1.000 |
+| reduced1 | (0.01, -0.01, 0.51) | (0.00, 0.00, 0.50) | 0.628 | 0.625 |
+| reduced2 | (0.02, -0.01, -0.02) | (0.00, 0.00, 0.00) | 0.500 | 0.500 |
+| reduced3 | (0.03, 0.00, -0.70) | (0.00, 0.00, -0.74) | 0.749 | 0.772 |
+| mixture of \|0⟩ and \|1⟩, 50/50 | (-0.01, -0.00, 0.00) | (0, 0, 0) | 0.500 | 0.5 |
+
+Measured in the X, Y and Z bases (3 circuits per state). Pure states come out slightly mixed (purity 0.96-0.98) because of device noise.
+
+```
+python levels/L7_noise_hardware/L7_01_pure_vs_mixed_states/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|
