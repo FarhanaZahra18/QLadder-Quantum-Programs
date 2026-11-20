@@ -48,6 +48,20 @@ t (us) | no DD   | model   | CPMG-2 DD
 python levels/L7_noise_hardware/L7_12_dynamical_decoupling/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc059vls2omc7388pgp0`, physical qubits [0, 1], 10 circuits × 1024 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_12_hardware.py`.
+
+| wait (µs) | 0 | 25 | 50 | 100 | 200 |
+|---|---|---|---|---|---|
+| Bell fidelity, no DD | 0.987 | 0.156 | 0.495 | 0.442 | 0.428 |
+| Bell fidelity, CPMG-2 | 0.988 | 0.595 | 0.354 | 0.370 | 0.293 |
+
+The real device does not follow the simple decay of the simulation. Without DD the fidelity drops to 0.16 at 25 µs and then rises again to about 0.5: the Bell phase is ROTATING at a steady rate (a constant frequency offset or a ZZ interaction between the two qubits), not just spreading out. DD removes most of that dip (0.59 instead of 0.16 at 25 µs). At longer waits DD gives lower values: T1 decay, pulse errors and the ZZ interaction between the pair (which X on both qubits does not cancel) are not removed by CPMG-2. Five wait times are too few to resolve the rotation; a finer time grid would show it as an oscillation.
+
+```
+python levels/L7_noise_hardware/L7_12_dynamical_decoupling/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

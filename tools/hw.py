@@ -7,6 +7,7 @@ Every hardware.py defines:
     OPTIMIZATION_LEVEL    optional transpiler level for the real backend (default 1)
     SAME_LAYOUT           optional: True puts every circuit of the program on the same physical qubits
     SCHEDULING            optional: "alap" to schedule delays (needed for idle-time experiments)
+    INITIAL_LAYOUT        optional: physical qubits to use, e.g. [0, 1]
 tools/run_hardware_batch.py runs all of them in ONE job and writes hardware_counts.json next to each.
 """
 import json
@@ -15,8 +16,8 @@ from pathlib import Path
 import numpy as np
 
 
-def load(folder) -> dict | None:
-    f = Path(folder) / "hardware_counts.json"
+def load(folder, stem: str = "hardware") -> dict | None:
+    f = Path(folder) / f"{stem}_counts.json"
     return json.loads(f.read_text()) if f.exists() else None
 
 
@@ -76,7 +77,7 @@ def sibling(hw_file, name: str):
 
 def show(hw_file, analyse) -> None:
     """Print the analysis of the saved run, or say that there is none yet."""
-    run = load(Path(hw_file).resolve().parent)
+    run = load(Path(hw_file).resolve().parent, Path(hw_file).stem)
     if run is None:
         print("no hardware run saved yet: python tools/run_hardware_batch.py")
         return
