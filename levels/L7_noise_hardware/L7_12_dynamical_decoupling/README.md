@@ -56,10 +56,23 @@ Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc059vls2omc7388pgp0`
 | Bell fidelity, no DD | 0.987 | 0.156 | 0.495 | 0.442 | 0.428 |
 | Bell fidelity, CPMG-2 | 0.988 | 0.595 | 0.354 | 0.370 | 0.293 |
 
-The real device does not follow the simple decay of the simulation. Without DD the fidelity drops to 0.16 at 25 µs and then rises again to about 0.5: the Bell phase is ROTATING at a steady rate (a constant frequency offset or a ZZ interaction between the two qubits), not just spreading out. DD removes most of that dip (0.59 instead of 0.16 at 25 µs). At longer waits DD gives lower values: T1 decay, pulse errors and the ZZ interaction between the pair (which X on both qubits does not cancel) are not removed by CPMG-2. Five wait times are too few to resolve the rotation; a finer time grid would show it as an oscillation.
+**Finer scan** (`hardware_scan.py`, job `dc05s2qnj2vs73ddgoc0`, same qubits, every 5 µs, 42 circuits × 1024 shots; table shows every 10 µs, all points in `hardware_scan_counts.json`):
+
+| wait (µs) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| no DD | 0.99 | 0.42 | 0.22 | 0.28 | 0.30 | 0.44 | 0.45 | 0.36 | 0.37 | 0.41 | 0.41 |
+| CPMG-2 | 0.99 | 0.80 | 0.61 | 0.48 | 0.34 | 0.25 | 0.24 | 0.28 | 0.29 | 0.29 | 0.29 |
+
+| Fit c + a·exp(−t/τ)·cos(2πft + φ) | f (kHz) | τ (µs) | rms error |
+|---|---|---|---|
+| no DD | 15.2 | 20 | 0.036 |
+| CPMG-2 | 7.0 | 34 | 0.018 |
+
+Without DD the fidelity falls to 0.22 by 20 µs and comes back to 0.50 at 55 µs: the Bell phase turns (about 15 kHz) while it also fades. With DD the first 30 µs are much better (0.80 instead of 0.42 at 10 µs, 0.61 instead of 0.22 at 20 µs): the fast turning is cancelled, as in the simulation. What remains is a slower decay with a weaker turn (about 7 kHz). That fits a ZZ interaction between the two qubits, which X on both qubits cannot cancel, plus T1 decay. The first run and the scan, taken about 45 minutes apart, differ at the same wait time (0.16 and 0.25 at 25 µs): real devices drift.
 
 ```
 python levels/L7_noise_hardware/L7_12_dynamical_decoupling/hardware.py
+python levels/L7_noise_hardware/L7_12_dynamical_decoupling/hardware_scan.py
 ```
 
 ## Framework differences
