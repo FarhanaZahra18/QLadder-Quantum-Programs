@@ -47,6 +47,20 @@ error: raw 0.0604, Richardson 0.0006
 python levels/L8_error_correction/L8_07_zero_noise_extrapolation/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_marrakesh** (IBM Heron r2) on 2026-11-20, job `dc07i25hdvas73bj398g`, physical qubits [0, 1], 12 circuits × 4096 shots (12-CNOT version, ideal ⟨Z0 Z1⟩ = -0.904; λ = 1, 3, 5 with 12, 36, 60 CZs). Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L8_07_hardware.py`.
+
+| Folding | λ = 1 | λ = 3 | λ = 5 | → 0, linear | → 0, Richardson |
+|---|---|---|---|---|---|
+| every gate (correct) | -0.807 | -0.674 | -0.558 | -0.867 | -0.881 |
+| CNOTs only (buggy) | -0.814 | -0.691 | -0.548 | -0.884 | -0.869 |
+
+Error against the ideal: raw 0.096, linear 0.037, Richardson 0.023: ZNE removes about three quarters of the error. What remains is mostly readout error, which folding does not scale: IBM's calibration gives 0.022 and 0.019 for these qubits, enough to shrink ⟨Z0 Z1⟩ by about 4 % (correcting it is L8-08). On this device the buggy folding gives almost the same answer, because one-qubit gates are about 10 times better than two-qubit gates: the bug only shows when one-qubit noise matters, as in the simulation.
+
+```
+python levels/L8_error_correction/L8_07_zero_noise_extrapolation/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|
