@@ -49,6 +49,27 @@ fit: A = 0.490, p = 0.9800, B = 0.500 -> error per Clifford r = 0.0100 (set: LAM
 python levels/L7_noise_hardware/L7_11_randomised_benchmarking/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc04vj5s2omc7388orpg`, physical qubit 0, 30 circuits × 1024 shots (6 lengths × 5 random sequences, up to 1500 Cliffords). Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_11_hardware.py`.
+
+| m | 1 | 100 | 300 | 600 | 1000 | 1500 |
+|---|---|---|---|---|---|---|
+| P(0), 5 sequences | 0.993 | 0.978 | 0.960 | 0.892 | 0.848 | 0.706 |
+
+| | Value |
+|---|---|
+| error per Clifford (floor fixed at ½) | 2.7e-04 |
+| error per Clifford (free fit, floor hits 0.3) | 1.7e-04 |
+| sx gates per Clifford on the device | 0.66 |
+| error per sx gate, ours | 4.1e-04 |
+| error per sx gate, IBM calibration | 2.2e-04 |
+
+The real qubit is so good that P(0) is still 0.71 after 1500 Cliffords, so the floor B cannot be fitted reliably; fixing it at ½ (the one-qubit value) is the standard fallback. Both estimates agree with IBM's own calibration within a factor of about 2. Many Cliffords are pure Z rotations, which IBM does in software (virtual rz, no error), so there are only 0.66 sx gates per Clifford.
+
+```
+python levels/L7_noise_hardware/L7_11_randomised_benchmarking/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|

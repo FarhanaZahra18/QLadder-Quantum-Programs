@@ -1,0 +1,73 @@
+# L7-12 · Dynamical decoupling
+
+| | |
+|---|---|
+| Level | L7 Noise & hardware · 7.3 Devices & benchmarking |
+| Concept | Protect idle qubits from slow noise by inserting X pulses that make the noise cancel itself |
+| Qubits | 2 |
+| Prerequisites | L7-11 |
+| Frameworks | Qiskit · PennyLane · Cirq |
+
+## What it does
+A Bell pair (\|00⟩ + \|11⟩)/√2 waits for time t. Each qubit has a constant but unknown frequency offset δ (different in every run, Gaussian spread σ = 2π × 10 kHz), so idling adds RZ(δ t) to each qubit.
+
+| | Sequence | Bell fidelity, averaged over the noise |
+|---|---|---|
+| No DD | wait t | (1 + exp(−σ²t²)) / 2 |
+| CPMG-2 DD | wait t/4 · X X · wait t/2 · X X · wait t/4 | 1 |
+
+The X pulses swap \|00⟩ and \|11⟩ for the middle half, so the phase gathered there cancels the phase of the two outer quarters. This works for any constant offset, but not for noise that changes faster than the pulse spacing.
+
+| t (µs) | 0 | 5 | 10 | 15 | 20 | 30 |
+|---|---|---|---|---|---|---|
+| no DD | 1.000 | 0.953 | 0.837 | 0.706 | 0.603 | 0.514 |
+| CPMG-2 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+
+The noise average uses Gauss–Hermite quadrature (7 points per qubit), which matches the formula to 10⁻⁴.
+
+## Expected output
+```
+
+     ┌───┐      ┌──────────┐┌───┐┌─────────┐ ┌───┐ ┌──────────┐     ┌───┐
+q_0: ┤ H ├──■───┤ Rz(0.25) ├┤ X ├┤ Rz(0.5) ├─┤ X ├─┤ Rz(0.25) ├──■──┤ H ├
+     └───┘┌─┴─┐┌┴──────────┤├───┤├─────────┴┐├───┤┌┴──────────┤┌─┴─┐└───┘
+q_1: ─────┤ X ├┤ Rz(-0.15) ├┤ X ├┤ Rz(-0.3) ├┤ X ├┤ Rz(-0.15) ├┤ X ├─────
+          └───┘└───────────┘└───┘└──────────┘└───┘└───────────┘└───┘     
+t (us) | no DD   | model   | CPMG-2 DD
+     0 | 1.0000  | 1.0000  | 1.0000
+     5 | 0.9530  | 0.9530  | 1.0000
+    10 | 0.8369  | 0.8369  | 1.0000
+    15 | 0.7057  | 0.7057  | 1.0000
+    20 | 0.6031  | 0.6031  | 1.0000
+    30 | 0.5143  | 0.5143  | 1.0000
+
+```
+
+## Run it
+```
+python levels/L7_noise_hardware/L7_12_dynamical_decoupling/qiskit_impl.py
+```
+
+## Framework differences
+| | Qiskit | PennyLane | Cirq |
+|---|---|---|---|
+| Here | pulses written by hand, `Statevector` | pulses by hand, `default.qubit` | pulses by hand, `cirq.Simulator` |
+| Built-in DD | `PadDynamicalDecoupling` transpiler pass; IBM Runtime option `dynamical_decoupling` (not used) | none | none |
+
+## Buggy variant
+`buggy/*_pulses_on_one_qubit.py`: the X pulses are applied to q0 only.
+
+| Test | Catches the bug? |
+|---|---|
+| only q0 is noisy | **no**: the pulsed qubit's noise is cancelled |
+| DD is better than no DD | **no**: one qubit's noise is still removed |
+| no noise at all | **no** |
+| both qubits noisy: fidelity = 1 | **yes**: it follows (1 + exp(−σ²t²/2)) / 2 instead |
+
+**Testing lesson:** put noise on every qubit in a test. Noise on one qubit only checks half of the protection.
+
+## Exercise
+Make the offsets change halfway through the wait (new δ for the second half). Predict first: does CPMG-2 still give fidelity 1?
+
+## What I learned
+_(Write your own notes here.)_
