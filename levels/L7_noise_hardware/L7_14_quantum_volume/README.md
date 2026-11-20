@@ -52,6 +52,21 @@ Quantum Volume: 8
 python levels/L7_noise_hardware/L7_14_quantum_volume/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_marrakesh** (IBM Heron r2; the least busy device at the time) on 2026-11-20, job `dc06ttdhdvas73bj25l0`, 300 circuits × 100 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L7_14_hardware.py`.
+
+| Width | CZ gates per circuit (compiled) | Mean HOP | ± 2σ | Result |
+|---|---|---|---|---|
+| 2 | 6.0 | 0.771 | 0.018 | pass |
+| 3 | 9.6 | 0.824 | 0.021 | pass |
+| 4 | 30.5 | 0.768 | 0.015 | pass |
+
+**Quantum Volume ≥ 16** (the largest width tested here, 4, passes). The real device does much better than the toy noise model: even width 4, with about 31 CZ gates, keeps HOP at 0.77, well above 2/3. Width 2 scores lower than width 3 even ideally (0.79 vs 0.86), because with 4 outcomes the heavy set has only 2 bitstrings. This is not IBM's official QV figure for the device: that needs larger widths and IBM's own procedure.
+
+```
+python levels/L7_noise_hardware/L7_14_quantum_volume/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|
