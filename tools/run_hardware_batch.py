@@ -43,9 +43,10 @@ def qubit_props(target, phys):
     for p in phys:
         qp = target.qubit_properties[p] if target.qubit_properties else None
         ro = target["measure"][(p,)].error if (p,) in target["measure"] else None
+        sx = target["sx"][(p,)].error if "sx" in target.operation_names and (p,) in target["sx"] else None
         out[str(p)] = {"t1_us": None if qp is None or qp.t1 is None else round(qp.t1 * 1e6, 2),
                        "t2_us": None if qp is None or qp.t2 is None else round(qp.t2 * 1e6, 2),
-                       "readout_error": ro}
+                       "readout_error": ro, "sx_error": sx}
     return out
 
 
