@@ -1,0 +1,341 @@
+{
+ "backend": "ibm_kingston",
+ "job_id": "dc03mf5hdvas73bitap0",
+ "date_utc": "2026-11-20 12:23",
+ "circuits": {
+  "t1_0": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 155,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 2,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 62,
+    "1": 4034
+   }
+  },
+  "t1_25": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 156,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 1844,
+    "1": 2252
+   }
+  },
+  "t1_50": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 156,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 1829,
+    "1": 2267
+   }
+  },
+  "t1_100": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 156,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2592,
+    "1": 1504
+   }
+  },
+  "t1_200": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 156,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3322,
+    "1": 774
+   }
+  },
+  "t1_300": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 156,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3643,
+    "1": 453
+   }
+  },
+  "t1_400": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 156,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3844,
+    "1": 252
+   }
+  },
+  "echo_0": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 155,
+    "rz": 1,
+    "measure": 1
+   },
+   "depth": 2,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 4030,
+    "1": 66
+   }
+  },
+  "echo_25": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 157,
+    "rz": 4,
+    "sx": 2,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2856,
+    "1": 1240
+   }
+  },
+  "echo_50": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 157,
+    "rz": 4,
+    "sx": 2,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2980,
+    "1": 1116
+   }
+  },
+  "echo_100": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 157,
+    "rz": 4,
+    "sx": 2,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3056,
+    "1": 1040
+   }
+  },
+  "echo_200": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 157,
+    "rz": 4,
+    "sx": 2,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2613,
+    "1": 1483
+   }
+  },
+  "echo_300": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 157,
+    "rz": 4,
+    "sx": 2,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2417,
+    "1": 1679
+   }
+  },
+  "echo_400": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "delay": 157,
+    "rz": 4,
+    "sx": 2,
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2243,
+    "1": 1853
+   }
+  }
+ }
+}

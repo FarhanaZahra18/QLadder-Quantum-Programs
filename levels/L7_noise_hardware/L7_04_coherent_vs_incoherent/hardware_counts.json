@@ -1,0 +1,409 @@
+{
+ "backend": "ibm_kingston",
+ "job_id": "dc03mf5hdvas73bitap0",
+ "date_utc": "2026-11-20 12:23",
+ "circuits": {
+  "plain_1": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 1,
+    "measure": 1
+   },
+   "depth": 2,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 55,
+    "1": 4041
+   }
+  },
+  "coh_1": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 88,
+    "1": 4008
+   }
+  },
+  "odd_1": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 2,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 4052,
+    "1": 44
+   }
+  },
+  "plain_2": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 2,
+    "measure": 1
+   },
+   "depth": 3,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 4045,
+    "1": 51
+   }
+  },
+  "coh_2": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 6,
+    "sx": 4,
+    "measure": 1
+   },
+   "depth": 11,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3903,
+    "1": 193
+   }
+  },
+  "odd_2": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 3,
+    "measure": 1
+   },
+   "depth": 4,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 62,
+    "1": 4034
+   }
+  },
+  "plain_4": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 4,
+    "measure": 1
+   },
+   "depth": 5,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 4040,
+    "1": 56
+   }
+  },
+  "coh_4": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 12,
+    "sx": 8,
+    "measure": 1
+   },
+   "depth": 21,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3449,
+    "1": 647
+   }
+  },
+  "odd_4": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 5,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 57,
+    "1": 4039
+   }
+  },
+  "plain_8": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 8,
+    "measure": 1
+   },
+   "depth": 9,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 4045,
+    "1": 51
+   }
+  },
+  "coh_8": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 24,
+    "sx": 16,
+    "measure": 1
+   },
+   "depth": 41,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2147,
+    "1": 1949
+   }
+  },
+  "odd_8": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 9,
+    "measure": 1
+   },
+   "depth": 10,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 72,
+    "1": 4024
+   }
+  },
+  "plain_16": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 16,
+    "measure": 1
+   },
+   "depth": 17,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 4012,
+    "1": 84
+   }
+  },
+  "coh_16": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 48,
+    "sx": 32,
+    "measure": 1
+   },
+   "depth": 81,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 74,
+    "1": 4022
+   }
+  },
+  "odd_16": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 17,
+    "measure": 1
+   },
+   "depth": 18,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 111,
+    "1": 3985
+   }
+  },
+  "plain_32": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 32,
+    "measure": 1
+   },
+   "depth": 33,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3933,
+    "1": 163
+   }
+  },
+  "coh_32": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 96,
+    "sx": 64,
+    "measure": 1
+   },
+   "depth": 161,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3942,
+    "1": 154
+   }
+  },
+  "odd_32": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "x": 33,
+    "measure": 1
+   },
+   "depth": 34,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 169,
+    "1": 3927
+   }
+  }
+ }
+}

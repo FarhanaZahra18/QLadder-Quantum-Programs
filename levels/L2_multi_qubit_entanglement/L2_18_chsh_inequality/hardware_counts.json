@@ -1,0 +1,135 @@
+{
+ "backend": "ibm_kingston",
+ "job_id": "dc03mf5hdvas73bitap0",
+ "date_utc": "2026-11-20 12:23",
+ "circuits": {
+  "a_b": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 5,
+    "sx": 4,
+    "measure": 2,
+    "cz": 1
+   },
+   "depth": 8,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 1728,
+    "10": 359,
+    "01": 293,
+    "11": 1716
+   }
+  },
+  "a_b2": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 5,
+    "sx": 4,
+    "measure": 2,
+    "cz": 1
+   },
+   "depth": 8,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 395,
+    "10": 1693,
+    "01": 1687,
+    "11": 321
+   }
+  },
+  "a2_b": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 7,
+    "sx": 5,
+    "measure": 2,
+    "cz": 1
+   },
+   "depth": 8,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 1713,
+    "10": 381,
+    "01": 287,
+    "11": 1715
+   }
+  },
+  "a2_b2": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 7,
+    "sx": 5,
+    "measure": 2,
+    "cz": 1
+   },
+   "depth": 8,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 1753,
+    "10": 364,
+    "01": 332,
+    "11": 1647
+   }
+  }
+ }
+}

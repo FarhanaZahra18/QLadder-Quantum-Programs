@@ -33,7 +33,9 @@ Pass criteria for the real run: P(00) + P(11) > 0.85, |P(00) − P(11)| < 0.1, a
 meas: 2/══════════════╩══╩═
                       0  1 
 ideal (q0-first): {'00': 0.4999999999999999, '01': 0.0, '10': 0.0, '11': 0.4999999999999999}
-no hardware run saved yet: run run_on_ibm.py once
+hardware: ibm_kingston | job dbvmf65s2omc73884ov0 | 2026-11-19 21:18 UTC
+hardware probabilities: {'00': 0.4932, '01': 0.0059, '10': 0.0117, '11': 0.4893}
+distance from ideal (TVD): 0.0176
 
 ```
 

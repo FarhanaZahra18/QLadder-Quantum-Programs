@@ -1,0 +1,138 @@
+{
+ "backend": "ibm_kingston",
+ "job_id": "dc03mf5hdvas73bitap0",
+ "date_utc": "2026-11-20 12:23",
+ "circuits": {
+  "00": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 12,
+    "sx": 6,
+    "x": 4,
+    "cz": 2,
+    "measure": 2
+   },
+   "depth": 14,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 3995,
+    "10": 48,
+    "01": 50,
+    "11": 3
+   }
+  },
+  "01": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 12,
+    "sx": 6,
+    "x": 2,
+    "cz": 2,
+    "measure": 2
+   },
+   "depth": 14,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 124,
+    "10": 6,
+    "01": 3907,
+    "11": 59
+   }
+  },
+  "10": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 12,
+    "sx": 6,
+    "x": 2,
+    "cz": 2,
+    "measure": 2
+   },
+   "depth": 14,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 44,
+    "10": 4000,
+    "01": 9,
+    "11": 43
+   }
+  },
+  "11": {
+   "shots": 4096,
+   "physical_qubits": [
+    0,
+    1
+   ],
+   "ops": {
+    "rz": 12,
+    "sx": 6,
+    "cz": 2,
+    "measure": 2
+   },
+   "depth": 12,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    },
+    "1": {
+     "t1_us": 340.66,
+     "t2_us": 597.85,
+     "readout_error": 0.00439453125
+    }
+   },
+   "counts": {
+    "00": 6,
+    "10": 109,
+    "01": 47,
+    "11": 3934
+   }
+  }
+ }
+}

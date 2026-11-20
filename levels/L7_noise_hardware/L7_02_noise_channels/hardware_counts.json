@@ -1,0 +1,283 @@
+{
+ "backend": "ibm_kingston",
+ "job_id": "dc03mf5hdvas73bitap0",
+ "date_utc": "2026-11-20 12:23",
+ "circuits": {
+  "i_x": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3396,
+    "1": 700
+   }
+  },
+  "i_y": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3172,
+    "1": 924
+   }
+  },
+  "i_z": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "sx": 2,
+    "rz": 2,
+    "measure": 1
+   },
+   "depth": 5,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2922,
+    "1": 1174
+   }
+  },
+  "x_x": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3382,
+    "1": 714
+   }
+  },
+  "x_y": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 878,
+    "1": 3218
+   }
+  },
+  "x_z": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "sx": 2,
+    "rz": 2,
+    "measure": 1
+   },
+   "depth": 5,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 1186,
+    "1": 2910
+   }
+  },
+  "y_x": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 603,
+    "1": 3493
+   }
+  },
+  "y_y": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 3174,
+    "1": 922
+   }
+  },
+  "y_z": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "sx": 2,
+    "rz": 2,
+    "measure": 1
+   },
+   "depth": 5,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 1187,
+    "1": 2909
+   }
+  },
+  "z_x": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 674,
+    "1": 3422
+   }
+  },
+  "z_y": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "rz": 3,
+    "sx": 2,
+    "measure": 1
+   },
+   "depth": 6,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 837,
+    "1": 3259
+   }
+  },
+  "z_z": {
+   "shots": 4096,
+   "physical_qubits": [
+    0
+   ],
+   "ops": {
+    "sx": 2,
+    "rz": 2,
+    "measure": 1
+   },
+   "depth": 5,
+   "qubit_properties": {
+    "0": {
+     "t1_us": 219.53,
+     "t2_us": 286.77,
+     "readout_error": 0.0263671875
+    }
+   },
+   "counts": {
+    "0": 2953,
+    "1": 1143
+   }
+  }
+ }
+}
