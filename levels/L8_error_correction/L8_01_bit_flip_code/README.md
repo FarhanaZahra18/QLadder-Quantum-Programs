@@ -60,6 +60,24 @@ bit-flip probability p = 0.3: logical error 0.21600 (3p^2 - 2p^3 = 0.21600), unp
 python levels/L8_error_correction/L8_01_bit_flip_code/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_kingston** (IBM Heron r2) on 2026-11-20, job `dc078p5s2omc7388s2c0`, physical qubits [105, 106, 117, 107, 104], 17 circuits × 1024 shots, with a real mid-circuit syndrome measurement and a classical if. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L8_01_hardware.py`.
+
+| Error | Measured syndrome | Recovered, θ = 0 | θ = π | θ = 1.2 | Recovered without correction (θ = 0) |
+|---|---|---|---|---|---|
+| none | 00 | 0.961 | 0.891 | 0.819 | 0.981 |
+| q0 | 10 | 0.849 | 0.864 | 0.871 | 0.033 |
+| q1 | 11 | 0.899 | 0.859 | 0.882 | 0.970 |
+| q2 | 01 | 0.954 | 0.911 | 0.863 | 0.972 |
+
+Two flips (q0 and q1) with correction: recovered 0.112: the code fails, as expected.
+
+Every syndrome is right and every single flip is fixed (an uncorrected flip on q0 is recovered only 3% of the time). The values are below 1 because the 5-qubit circuit needs about 20 CZs after routing on IBM's heavy-hex layout, and because the data qubits wait idle while the classical decision is made: even with no error, the correcting circuit recovers 0.96 against 0.98 without it, and superpositions (θ = 1.2) lose the most during that wait.
+
+```
+python levels/L8_error_correction/L8_01_bit_flip_code/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|
