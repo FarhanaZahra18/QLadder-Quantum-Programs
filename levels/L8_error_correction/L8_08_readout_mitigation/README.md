@@ -50,6 +50,32 @@ no crosstalk: tensored Bell <Z0 Z1> = +1.0000 (exact)
 python levels/L8_error_correction/L8_08_readout_mitigation/qiskit_impl.py
 ```
 
+## Real hardware
+Run on **ibm_marrakesh** (IBM Heron r2) on 2026-11-20, job `dc07oeqnj2vs73ddjm10`, physical qubits [0, 1], 12 circuits × 4096 shots. Counts: `hardware_counts.json` · analysis: `hardware.py` · tests: `test_L8_08_hardware.py`.
+
+Calibration diagonal (P(read the prepared state)): 00 0.951, 01 0.959, 10 0.946, 11 0.959.
+
+| State | ⟨Z0 Z1⟩ ideal | raw | full | tensored |
+|---|---|---|---|---|
+| bell | +1.000 | +0.906 | +0.995 | +0.995 |
+| ry | +0.252 | +0.242 | +0.266 | +0.268 |
+
+Combined with ZNE (L8-07's 12-CNOT circuit, same qubits, same job):
+
+| | ⟨Z0 Z1⟩ | Error |
+|---|---|---|
+| raw (λ = 1) | -0.796 | 0.108 |
+| readout mitigation only | -0.867 | 0.037 |
+| ZNE only | -0.855 | 0.048 |
+| ZNE + readout mitigation | -0.931 | 0.027 |
+| ideal | -0.904 | 0.000 |
+
+Each method removes one kind of error, and together they come closest: the error drops from 0.108 to 0.027. The combined value slightly overshoots the ideal: Richardson extrapolation amplifies shot noise (about ±0.03 here). Full and tensored calibration agree on this device (little readout crosstalk). For the RY state mitigation does not help: its raw error (0.010) is already at the level of shot noise and small gate errors, which readout mitigation cannot remove.
+
+```
+python levels/L8_error_correction/L8_08_readout_mitigation/hardware.py
+```
+
 ## Framework differences
 | | Qiskit | PennyLane | Cirq |
 |---|---|---|---|
