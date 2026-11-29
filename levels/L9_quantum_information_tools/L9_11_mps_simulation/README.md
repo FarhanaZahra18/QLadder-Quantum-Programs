@@ -18,7 +18,7 @@ Each qubit has a tensor of shape (left bond, 2, right bond). A one-qubit gate ch
 | 4 brickwork layers, CNOT | 98 | 2, 4, …, 4, 2 | 0.82 |
 | 10 brickwork layers, CNOT | 245 | 2, 4, 8, 16, 32, 16, 8, 4, 2 | 2.23 |
 
-Truncating the deep circuit: χ = 2 → F = 0.17, χ = 4 → 0.67, χ = 8 → 0.95, χ = 16 → 1.0000. At 10 qubits a full-χ MPS is not smaller than the state vector; the gain comes for many qubits with limited entanglement.
+Truncating the deep circuit (the printed "summed discarded weight" adds the fraction cut at every gate, so it can exceed 1): χ = 2 → F = 0.17, χ = 4 → 0.67, χ = 8 → 0.95, χ = 16 → 1.0000. At 10 qubits a full-χ MPS is not smaller than the state vector; the gain comes for many qubits with limited entanglement.
 
 ## Expected output
 ```
@@ -29,11 +29,11 @@ brick_cz     98 [2, 4, 4, 4, 4, 4, 4, 4, 2]          4        1.0000000000      
 brick_cx     98 [2, 4, 4, 4, 4, 4, 4, 4, 2]          4        1.0000000000       0.8203
 deep_cx     245 [2, 4, 8, 16, 32, 16, 8, 4, 2]      32        1.0000000000       2.2290
 truncation of deep_cx:
-  chi =  2: fidelity 0.1662   discarded weight 1.7105   72 numbers (state vector: 1024)
-  chi =  4: fidelity 0.6662   discarded weight 0.4083   232 numbers (state vector: 1024)
-  chi =  8: fidelity 0.9470   discarded weight 0.0536   680 numbers (state vector: 1024)
-  chi = 16: fidelity 1.0000   discarded weight 0.0000   1704 numbers (state vector: 1024)
-  chi = 32: fidelity 1.0000   discarded weight 0.0000   2728 numbers (state vector: 1024)
+  chi =  2: fidelity 0.1662   summed discarded weight 1.7105   72 numbers (state vector: 1024)
+  chi =  4: fidelity 0.6662   summed discarded weight 0.4083   232 numbers (state vector: 1024)
+  chi =  8: fidelity 0.9470   summed discarded weight 0.0536   680 numbers (state vector: 1024)
+  chi = 16: fidelity 1.0000   summed discarded weight 0.0000   1704 numbers (state vector: 1024)
+  chi = 32: fidelity 1.0000   summed discarded weight 0.0000   2728 numbers (state vector: 1024)
 Aer MPS bond dims for brick_cx: [2, 4, 4, 4, 4, 4, 4, 4, 2]
 
 ```

@@ -108,7 +108,7 @@ if __name__ == "__main__":
     for chi in common.CHIS:
         t, _, w = mps_run(common.CIRCUITS["deep_cx"], chi)
         n_params = sum(x.size for x in t)
-        print(f"  chi = {chi:>2}: fidelity {common.fidelity(mps_state(t), psi):.4f}   discarded weight {w:.4f}   "
+        print(f"  chi = {chi:>2}: fidelity {common.fidelity(mps_state(t), psi):.4f}   summed discarded weight {w:.4f}   "
               f"{n_params} numbers (state vector: {2 ** common.N})")
     a_psi, lam = aer_mps(common.CIRCUITS["brick_cx"])
     print("Aer MPS bond dims for brick_cx:", [len(l) for l in lam])
