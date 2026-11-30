@@ -1,0 +1,55 @@
+"""L10-02 Statistical test on counts (PennyLane).
+
+Same chi-square test as qiskit_impl.py on counts from qml.counts with a seeded default.qubit device (one device
+per seed) and qml.set_shots.
+"""
+import importlib.util
+from pathlib import Path
+
+import numpy as np
+import pennylane as qml
+from scipy.stats import chi2
+
+_spec = importlib.util.spec_from_file_location("l10_02_common", Path(__file__).parent / "common.py")
+common = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(common)
+
+
+def chi_square_test(counts: dict, probs: dict, shots: int):
+    """(statistic, degrees of freedom, p-value)."""
+    keep = [o for o in common.OUTCOMES if probs.get(o, 0) > 0]
+    if any(counts.get(o, 0) for o in common.OUTCOMES if o not in keep):
+        return float("inf"), len(keep) - 1, 0.0
+    stat = sum((counts.get(o, 0) - shots * probs[o]) ** 2 / (shots * probs[o]) for o in keep)
+    dof = len(keep) - 1
+    return float(stat), dof, float(chi2.sf(stat, dof))
+
+
+def _program(variant):
+    for op in common.VARIANTS[variant]:
+        if op[0] == "ry":
+            qml.RY(op[1], wires=op[2])
+        elif op[0] == "h":
+            qml.Hadamard(wires=op[1])
+        else:
+            qml.CNOT(wires=[op[1], op[2]])
+
+
+def counts(variant, shots=common.SHOTS, seed=0) -> dict:
+    @qml.set_shots(shots)
+    @qml.qnode(qml.device("default.qubit", wires=2, seed=seed))
+    def run():
+        _program(variant)
+        return qml.counts(wires=[0, 1])
+    return {str(k): int(v) for k, v in run().items()}
+
+
+def p_values(variant, reference="correct", seeds=common.SEEDS, shots=common.SHOTS) -> np.ndarray:
+    probs = common.expected_probs(reference)
+    return np.array([chi_square_test(counts(variant, shots, s), probs, shots)[2] for s in seeds])
+
+
+if __name__ == "__main__":
+    for v in ("correct", "slightly_off", "missing_cx"):
+        ps = p_values(v)
+        print(f"{v:<13} rejected {np.mean(ps < common.ALPHA):.3f}   mean p {ps.mean():.3f}")
