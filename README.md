@@ -1,4 +1,6 @@
-# Quantum Programs Dataset
+# QLadder
+
+**Verified quantum programs in Qiskit, PennyLane and Cirq, with seeded bugs**
 
 126 verified quantum programs, from a single qubit to error correction and testing,
 each written in **Qiskit, PennyLane and Cirq**. Every program comes with tests,
