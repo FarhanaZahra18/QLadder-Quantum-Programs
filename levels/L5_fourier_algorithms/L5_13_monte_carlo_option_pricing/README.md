@@ -81,4 +81,6 @@ python levels/L5_fourier_algorithms/L5_13_monte_carlo_option_pricing/qiskit_impl
 Change the strike to 2.5. Work out F_MAX and the exact option value by hand, then run it. Does the 200-shot estimate stay within 0.005?
 
 ## What I learned
-_(Write your own notes here.)_
+- Toy option pricing: expected payoff as an amplitude.
+- Bug to watch for: the payoff rotation reads the price register in reverse bit order.
+- Testing: a uniform distribution is symmetric under any relabelling of prices, so it can't catch a bit-order bug. Test with a non-uniform distribution.

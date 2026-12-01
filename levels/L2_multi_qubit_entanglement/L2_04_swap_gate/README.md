@@ -55,4 +55,5 @@ python levels/L2_multi_qubit_entanglement/L2_04_swap_gate/qiskit_impl.py
 Is SWAP symmetric, i.e. is SWAP(0,1) the same as SWAP(1,0)? What about the 3-CNOT version if you start with CNOT(1→0) instead?
 
 ## What I learned
-_(Write your own notes here.)_
+- Exchange two qubits; SWAP = 3 CNOTs.
+- Bug to watch for: all three CNOTs point the same way (a copy-paste slip). Three identical CNOTs cancel down to one CNOT, not a SWAP.

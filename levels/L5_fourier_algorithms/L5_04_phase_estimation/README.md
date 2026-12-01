@@ -91,4 +91,6 @@ python levels/L5_fourier_algorithms/L5_04_phase_estimation/qiskit_impl.py
 Estimate the phase of T. Then add a 4th counting qubit: what does P(2π/3) give now, and how close is it to 1/3?
 
 ## What I learned
-_(Write your own notes here.)_
+- Read the eigenphase of U with controlled-U powers + inverse QFT.
+- Bug to watch for: counting qubit j applies U^(2^j) instead of U^(2^(n−1−j)). That's the layout of textbook code written for Qiskit's little-endian order, used here where q0 is the most significant bit.
+- Testing: "the most likely outcome is correct" is a weak oracle. When the theory says a probability is exactly 1, test for 1.

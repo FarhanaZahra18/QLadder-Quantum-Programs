@@ -109,4 +109,6 @@ Qiskit's built-in `QFTGate` would need its qubits reversed (L5-01), so the Qiski
 Make a **constant** adder (add a fixed number, e.g. 3, with no a register): which single-qubit phase gates replace the controlled ones?
 
 ## What I learned
-_(Write your own notes here.)_
+- Addition in Fourier space: a + b as phase rotations, no carry qubits.
+- Bug to watch for: the weight of bit aᵢ is 2^i instead of 2^(n−1−i). The circuit then adds reverse(a) (a's bits read backwards).
+- Testing: half of all 3-bit numbers read the same backwards, so hand-picked examples often hide bit-order bugs. Run the full table (only 64 cases here).

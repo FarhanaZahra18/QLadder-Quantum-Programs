@@ -84,4 +84,6 @@ python levels/L3_circuit_techniques/L3_03_uncomputation/qiskit_impl.py
 Compute x0 AND (NOT x1) instead. Which extra gates go in the compute step, and in what order must the uncompute step undo them?
 
 ## What I learned
-_(Write your own notes here.)_
+- Undo scratch work so the ancilla returns to |0⟩.
+- Bug to watch for: the uncompute Toffoli is forgotten.
+- Testing: checking only the output can never catch this bug. A test must also check that the scratch qubits come back clean.

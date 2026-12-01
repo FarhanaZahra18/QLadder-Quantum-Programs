@@ -77,4 +77,6 @@ python levels/L6_variational_hybrid/L6_05_qaoa_maxcut/qiskit_impl.py
 Try the triangle graph: `run(common.START_P1, common.TRIANGLE)`. Max cut is 2 of 3 edges: what ratio does p = 1 reach? Why can a triangle never be cut completely?
 
 ## What I learned
-_(Write your own notes here.)_
+- Alternate a cost Hamiltonian and a mixer Hamiltonian, then optimise the angles.
+- Bug to watch for: inside each layer, the mixer comes before the cost. |+⟩^4 is unchanged by the first mixer, and the last cost layer is diagonal, so it changes no probability. p = 2 collapses to p = 1.
+- Testing: "finds a good answer" is a weak oracle for QAOA. Check that more layers help, and compare ⟨C⟩ at fixed angles with an independent simulation.

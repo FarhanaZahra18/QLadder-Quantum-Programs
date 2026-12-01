@@ -76,4 +76,6 @@ Qiskit count keys are written c2 c1 c0 (right to left), so the code reverses the
 Replace steps 2–3 with a plain CNOT(q0 → q1) and measure at the end. Are the statistics of q1 the same? (This is the *deferred measurement principle*.) Is q0 still reset?
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure partway through, then choose the next gates from the result.
+- Bug to watch for: the condition reads a bit that is always 0, so the correction never runs.
+- Testing: a correction can only be tested on inputs that *need* correcting. Starting from |0⟩ is the most common test, and here it can't catch anything.

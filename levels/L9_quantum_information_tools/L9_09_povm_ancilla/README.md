@@ -82,4 +82,6 @@ python levels/L9_quantum_information_tools/L9_09_povm_ancilla/qiskit_impl.py
 Unambiguously discriminate |0⟩ and |+i⟩ instead. Is the success probability the same? Predict, then build the elements.
 
 ## What I learned
-_(Write your own notes here.)_
+- A generalised measurement with more than two outcomes on one qubit, built from one extra qubit.
+- Bug to watch for: the SIC elements get weight ¼ instead of ½, so they sum to I/2.
+- Testing: a downstream step can hide an upstream bug. Here the circuit still gives the right probabilities, while the POVM elements themselves are wrong. Test both, and check that they agree.

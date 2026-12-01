@@ -37,4 +37,5 @@ python levels/L1_foundations/L1_02_bit_flip_with_x/cirq_impl.py
 Predict the output of X applied 3 times, then 4 times. What's the rule?
 
 ## What I learned
-_(Write your own notes here.)_
+- X is the quantum NOT gate.
+- Bug to watch for: X is applied twice by copy-paste. Since X·X = I (identity), the flip cancels and every result is 0.

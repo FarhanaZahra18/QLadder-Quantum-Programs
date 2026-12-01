@@ -84,4 +84,6 @@ python levels/L6_variational_hybrid/L6_07_quantum_natural_gradient/qiskit_impl.p
 Set λ = 0.1 and then λ = 1. How does the QNG curve change? What does QNG turn into when λ is very large?
 
 ## What I learned
-_(Write your own notes here.)_
+- Geometry-aware training: rescale the gradient by how much the state changes.
+- Bug to watch for: the QNG step solves g·x = ∇E with no λ.
+- Testing: an optimiser that "gets there in the end" can hide unstable steps. Test near singular points and check the step size, not only the final value.

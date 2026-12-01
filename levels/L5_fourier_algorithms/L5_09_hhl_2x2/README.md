@@ -85,4 +85,6 @@ Why it hides: for this A, A⁻¹ = Z·A·Z / det(A). So A·b and A⁻¹·b diffe
 Change A to [[2, 1], [1, 2]] = 2·I + X (eigenvalues 1 and 3) and update the phase and RX angles to match. Does the clock still read λ exactly with t = π/2? Then try eigenvalues 1 and 1.5: what happens to the fidelity, and why?
 
 ## What I learned
-_(Write your own notes here.)_
+- Solve A x = b by inverting eigenvalues; condition number.
+- Bug to watch for: the ancilla rotation uses sin = λ/3 instead of C/λ, so the circuit computes A·b instead of A⁻¹·b.
+- Testing: an output that only checks probabilities is a weak oracle for algorithms whose answer lives in amplitudes. Test with general inputs and compare amplitudes (fidelity) or an extra quantity such as the success probability.

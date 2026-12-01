@@ -51,4 +51,5 @@ A classic bug: the quantum part is right, the classical post-processing is wrong
 How many shots do you need for a typical error of 0.001? (Hint: solve 0.5/√N = 0.001.)
 
 ## What I learned
-_(Write your own notes here.)_
+- The Born rule from sampling: more shots, better estimate.
+- Bug to watch for: divides by a hard-coded `1000` instead of `shots`.

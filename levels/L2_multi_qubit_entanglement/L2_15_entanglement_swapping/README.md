@@ -62,4 +62,5 @@ Note: putting the corrections on q0 instead of q3 would *not* be a bug: on a Bel
 Chain it: with three Bell pairs (q0-q1, q2-q3, q4-q5), swap twice to entangle q0 and q5. How many classical bits must be sent?
 
 ## What I learned
-_(Write your own notes here.)_
+- Entangle two qubits that never interacted.
+- Bug to watch for: the middle station does its Bell measurement on q0 and q2 instead of q1 and q2 (the qubits it actually holds).

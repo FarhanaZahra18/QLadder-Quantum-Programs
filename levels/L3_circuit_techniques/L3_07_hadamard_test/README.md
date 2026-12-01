@@ -73,4 +73,6 @@ With seed 42, Qiskit and PennyLane give identical estimates. Cirq reuses one ran
 Set \|ψ⟩ = \|+⟩ and U = S. Predict ⟨U⟩ by hand before running it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Estimate ⟨ψ|U|ψ⟩ with one ancilla and a controlled-U.
+- Bug to watch for: the imaginary-part circuit uses S instead of S†, so the imaginary part comes out with the wrong sign.
+- Testing: Pauli observables are the most common test inputs, but they are Hermitian and can never reveal a sign bug in the imaginary part.

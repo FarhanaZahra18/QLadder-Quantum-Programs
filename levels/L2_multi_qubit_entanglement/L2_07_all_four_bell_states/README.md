@@ -51,4 +51,5 @@ Same circuit everywhere. Qiskit's raw bitstrings are reversed, so for Ψ± "01" 
 Ψ− is the only Bell state that picks up a minus sign when you SWAP the two qubits. Check this with the SWAP gate from L2-04.
 
 ## What I learned
-_(Write your own notes here.)_
+- The Bell basis; telling ± apart with X-basis measurement.
+- Bug to watch for: Φ− is prepared with flags (0, 1) instead of (1, 0), so X goes on the wrong qubit. "phi_minus" silently comes out as Ψ+.

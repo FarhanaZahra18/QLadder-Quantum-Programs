@@ -73,4 +73,6 @@ python levels/L8_error_correction/L8_10_randomised_compiling/qiskit_impl.py
 Replace the error with RZ(0.15) on the control. Does it still add up coherently without twirling? Predict, then run.
 
 ## What I learned
-_(Write your own notes here.)_
+- Random Pauli frames turn a coherent error into a random (Pauli) one, which accumulates far more slowly.
+- Bug to watch for: the frame is propagated without phase kickback, so Z on the target stays Z_t instead of becoming Z_c Z_t.
+- Testing: twirling must be invisible when there is no error. Check every frame at ε = 0 before looking at how much it helps.

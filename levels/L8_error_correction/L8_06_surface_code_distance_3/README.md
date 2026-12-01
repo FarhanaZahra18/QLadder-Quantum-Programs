@@ -71,4 +71,6 @@ Do not apply a 17-qubit `SparsePauliOp` with `Statevector.evolve`: it builds a d
 Apply X on q0 and X on q3 together. Predict the syndrome, the fix, and whether |0_L⟩ survives.
 
 ## What I learned
-_(Write your own notes here.)_
+- Rotated surface code: 9 data + 8 measurement qubits, local weight-4 and weight-2 stabilisers.
+- Bug to watch for: the bottom X-type boundary stabiliser is measured on qubits 7, 8 instead of 6, 7.
+- Testing: test both |0_L⟩ and |+_L⟩. A layout bug in the X-type stabilisers is invisible on |0_L⟩, because Z errors do nothing to logical Z.

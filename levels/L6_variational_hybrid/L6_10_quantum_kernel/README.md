@@ -71,4 +71,6 @@ python levels/L6_variational_hybrid/L6_10_quantum_kernel/qiskit_impl.py
 Change `REPS` from 2 to 1. Predict first: does the kernel get "wider" (larger off-diagonal values)? What happens to test accuracy?
 
 ## What I learned
-_(Write your own notes here.)_
+- A quantum circuit computes the kernel; a classical model does the learning.
+- Bug to watch for: a typo when mirroring (`K[j, i] = K[j, i]`) leaves the lower triangle at 0.
+- Testing: "eigenvalues are positive" is not a PSD check for a matrix that isn't symmetric. Test the defining properties directly: symmetry first.

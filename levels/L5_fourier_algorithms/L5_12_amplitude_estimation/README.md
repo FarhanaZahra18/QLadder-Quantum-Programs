@@ -78,4 +78,6 @@ python levels/L5_fourier_algorithms/L5_12_amplitude_estimation/qiskit_impl.py
 Add a 4th counting qubit (M = 16). Predict the best â for a = 0.3, then run it. How does P(within bound) change?
 
 ## What I learned
-_(Write your own notes here.)_
+- Estimate a probability with phase estimation of the Grover operator.
+- Bug to watch for: the oracle flips the sign of |0⟩ instead of the good state |1⟩.
+- Testing: a = 0.5 is a symmetric input that hides "good vs bad swapped" bugs (like a palindrome in L3). Always test an asymmetric value.

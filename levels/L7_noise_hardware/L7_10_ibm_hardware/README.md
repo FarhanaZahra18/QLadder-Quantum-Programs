@@ -68,4 +68,6 @@ python levels/L7_noise_hardware/L7_10_ibm_hardware/qiskit_impl.py
 Rerun with the CNOT replaced by CZ (and no other change). Predict first: the ideal counts, and what the real device shows.
 
 ## What I learned
-_(Write your own notes here.)_
+- Run a circuit on a real quantum computer and compare its counts with the ideal result.
+- Bug to watch for: the CNOT is left out, so the circuit makes |+⟩|0⟩: 00 and 10 with probability ½ each.
+- Testing: checking one outcome is not enough. Compare the whole distribution.

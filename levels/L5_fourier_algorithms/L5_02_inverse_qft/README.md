@@ -80,4 +80,6 @@ python levels/L5_fourier_algorithms/L5_02_inverse_qft/qiskit_impl.py
 Run `readout_probs(0.3)` and `readout_probs(0.31)`. Which outcomes are most likely? How many qubits would you need to tell 0.30 and 0.31 apart?
 
 ## What I learned
-_(Write your own notes here.)_
+- Undo the QFT: reverse the gates, negate the angles; read out a phase.
+- Bug to watch for: the gate order is reversed correctly, but the controlled-phase angles keep their + sign.
+- Testing: phases 0 and ½ are real (±1) and hide every sign error. Test with complex phases. This is the same lesson as L3-07, now inside a bigger circuit.

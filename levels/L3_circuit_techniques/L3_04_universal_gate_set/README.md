@@ -90,4 +90,6 @@ Qiskit's matrix is little-endian, the others are qubit-0-first, but each compari
 Build Sdg (S†) from T† only. Then search `best_ht_word(common.rz(1.0), 20)`: why is T the best word for a while?
 
 ## What I learned
-_(Write your own notes here.)_
+- {H, T, T†, CNOT} can build any circuit, exactly or approximately.
+- Bug to watch for: in the Toffoli construction one T† (on qubit 1, near the end) is written as T.
+- Testing: a gate decomposition can pass every classical input and still be wrong. Phase errors only show up on superposition inputs, so compare unitaries (or test with |+⟩ inputs).

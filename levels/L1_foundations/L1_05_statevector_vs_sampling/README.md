@@ -45,4 +45,5 @@ For |−⟩ it reports a probability of −0.707, which is impossible. The test 
 Make |−⟩ with X then H instead of H then Z. Is the statevector the same?
 
 ## What I learned
-_(Write your own notes here.)_
+- Exact amplitudes vs measured counts.
+- Bug to watch for: uses amplitudes as probabilities, forgetting to square.

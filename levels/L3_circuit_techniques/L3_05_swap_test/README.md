@@ -81,4 +81,6 @@ With seed 42, Qiskit and PennyLane give identical estimates; Cirq's differ but s
 Swap-test two *two-qubit* states. How many controlled-SWAPs do you need?
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure how similar two states are without learning them.
+- Bug to watch for: the final H on the ancilla is forgotten. Without it the branches never interfere, so P(0) = 0.5 for every pair and the overlap always reads ~0.
+- Testing: if the correct answer happens to equal what the bug outputs, the test can't tell them apart. Include cases where the expected value is far from 0.5.

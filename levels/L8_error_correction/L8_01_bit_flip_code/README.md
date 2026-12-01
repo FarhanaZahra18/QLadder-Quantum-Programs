@@ -100,4 +100,7 @@ python levels/L8_error_correction/L8_01_bit_flip_code/hardware.py
 Flip q0 and q2 together. Predict first: the syndrome, which qubit gets "corrected", and whether the logical state survives.
 
 ## What I learned
-_(Write your own notes here.)_
+- Protect one qubit against a bit flip by spreading it over three, and find the flip without measuring the data.
+- Bug to watch for: the table sends syndrome 10 to q2 and 01 to q0.
+- Testing: test every entry of a lookup table, not just the middle one or the "no error" case.
+- On IBM hardware every syndrome was right and every single flip was fixed; values stayed below 1 because of routing and idle time.

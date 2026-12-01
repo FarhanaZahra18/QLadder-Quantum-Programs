@@ -57,4 +57,5 @@ Both are among the most common bugs in real quantum code, and they cause no erro
 In each framework, prepare qubit 0 = 0, qubit 1 = 1. Write down what each prints before running it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Tensor product, and how frameworks order bits.
+- Bug to watch for: bit order. Qiskit code that forgets to reverse the bitstring, or PennyLane/Cirq code that reverses it anyway; no error appears, the program just reports the wrong qubit.

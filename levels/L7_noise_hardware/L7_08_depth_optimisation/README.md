@@ -91,4 +91,7 @@ python levels/L7_noise_hardware/L7_08_depth_optimisation/hardware.py
 Add `("h", 1)` before the last gate in `PROGRAM`. Predict first: the depth before and after optimisation in each framework.
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure depth, width and gate count, and reduce them by removing redundant gates.
+- Bug to watch for: the metrics report the number of qubits as the depth.
+- Testing: pick test inputs where the quantities you could confuse have different values. On GHZ, depth and width are equal, so the test cannot tell them apart.
+- On IBM hardware the optimised circuit (depth 11, 1 CZ) was closer to ideal than the original (depth 24, 3 CZ).

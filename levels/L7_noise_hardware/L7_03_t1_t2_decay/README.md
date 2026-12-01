@@ -101,4 +101,7 @@ python levels/L7_noise_hardware/L7_03_t1_t2_decay/hardware.py
 Set T2 = 2·T1 = 100 µs. Predict first: what is λ? What does that mean physically?
 
 ## What I learned
-_(Write your own notes here.)_
+- Amplitude damping (T1) and phase damping (T2); measuring both.
+- Bug to watch for: λ is computed from T2 alone, forgetting the dephasing that amplitude damping already causes.
+- Testing: a model that is right when one effect is switched off can still combine effects wrongly. Test with both effects on, against a trusted reference.
+- On IBM hardware the fitted T1 and T2 (155 and 214 µs) agreed only roughly with IBM's calibration: real qubits drift.

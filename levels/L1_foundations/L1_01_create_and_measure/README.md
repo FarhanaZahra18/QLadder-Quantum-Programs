@@ -35,4 +35,5 @@ python levels/L1_foundations/L1_01_create_and_measure/cirq_impl.py
 Measure 10 times instead of 1000. Does the result change? Why not?
 
 ## What I learned
-_(Write your own notes here.)_
+- A new qubit always starts in |0⟩.
+- Bug to watch for: a leftover X gate flips the qubit, so every result is 1. The test file checks that this bug is caught.

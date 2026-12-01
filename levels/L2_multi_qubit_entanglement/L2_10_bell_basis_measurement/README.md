@@ -57,4 +57,5 @@ Same two gates everywhere. Remember Qiskit's reversed bitstrings: Φ− shows up
 Feed the Bell measurement a non-Bell state, e.g. \|00⟩. What results do you get? Why are they random?
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure *which* Bell state you have, in one shot.
+- Bug to watch for: H then CNOT instead of CNOT then H. Undoing a sequence means reversing its order, like taking off your shoes before your socks.

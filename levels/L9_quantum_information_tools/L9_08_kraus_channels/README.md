@@ -89,4 +89,6 @@ Aer's Kraus operators differ from these by a unitary mixing; the channel is the 
 Apply amplitude damping γ twice in a row. Is the result amplitude damping again? With which γ? Predict, then check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Noise as completely positive, trace-preserving maps written with Kraus operators.
+- Bug to watch for: amplitude damping's K0 has 1 − γ where it needs √(1 − γ).
+- Testing: check Kraus completeness directly. Endpoint parameters (0 and 1) and the ground state hide wrong square roots.

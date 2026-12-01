@@ -98,4 +98,7 @@ python levels/L7_noise_hardware/L7_04_coherent_vs_incoherent/hardware.py
 Replace every second RX(ε) with RX(−ε). Predict first: what happens to the coherent error after N = 8 gates?
 
 ## What I learned
-_(Write your own notes here.)_
+- Systematic over-rotation vs random noise: same one-gate error, different growth.
+- Bug to watch for: the over-rotation RX(ε) is modelled as a random bit flip with the same one-gate error sin²(ε/2), a common simplification of a coherent error.
+- Testing: a one-gate error rate can't tell coherent from incoherent errors. Test how the error grows over many repetitions.
+- On IBM hardware coherent error grew like N² and random error like N (fitted exponents 1.96 and 0.96).

@@ -97,4 +97,7 @@ python levels/L7_noise_hardware/L7_12_dynamical_decoupling/hardware_scan.py
 Make the offsets change halfway through the wait (new δ for the second half). Predict first: does CPMG-2 still give fidelity 1?
 
 ## What I learned
-_(Write your own notes here.)_
+- Protect idle qubits from slow noise by inserting X pulses that make the noise cancel itself.
+- Bug to watch for: the X pulses are applied to q0 only.
+- Testing: put noise on every qubit in a test. Noise on one qubit only checks half of the protection.
+- On IBM hardware the CPMG-2 sequence kept the Bell state better at short waits; the idle phase drift (~15 kHz) mattered as much as decay.

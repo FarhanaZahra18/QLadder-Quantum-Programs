@@ -77,4 +77,6 @@ Same as L5-06: controlled matrix gates (Qiskit needs the work qubits reversed), 
 Use p = 13 and g = 2 (order 12). Why can't 2-qubit or 3-qubit exponent registers give exact peaks any more?
 
 ## What I learned
-_(Write your own notes here.)_
+- Shor's second algorithm: find x in h = gˣ mod p.
+- Bug to watch for: the classical step works mod p = 5 instead of mod the order r = 4.
+- Testing: x = 0 and 1 are the natural first test values, and here the wrong arithmetic happens to fit them, even more often than the right arithmetic. A success *threshold* ("at least 50%") can't tell; compare against the exact expected probability.

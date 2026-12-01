@@ -71,4 +71,6 @@ python levels/L6_variational_hybrid/L6_16_fermion_to_qubit_mappings/qiskit_impl.
 Map the hopping term a₀†a₂ + a₂†a₀ by hand with Jordan–Wigner. Which Pauli strings appear? Then check with `common.map_hamiltonian`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Jordan–Wigner and Bravyi–Kitaev: turn fermion operators into Pauli strings.
+- Bug to watch for: the Jordan–Wigner Z string is dropped, so different modes no longer anticommute.
+- Testing: simple cases (diagonal terms, nearest neighbours) hide missing fermionic signs. Test the defining algebra and a long-range term.

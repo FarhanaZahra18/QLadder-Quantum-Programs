@@ -76,4 +76,6 @@ python levels/L6_variational_hybrid/L6_01_expectation_values/qiskit_impl.py
 Set b = 0 and predict ⟨IY⟩ and ⟨YX⟩ before running. Then add a term 0.4·YY: is it also 0 for real states? Why or why not?
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure ⟨H⟩ for a sum of Pauli terms: exactly and from measurements.
+- Bug to watch for: the Y-basis rotation uses S instead of S†, so every measured Y factor has the wrong sign (it measures −Y).
+- Testing: real-amplitude test states can't see sign bugs in Y measurements. Include states with complex amplitudes (an RX or a phase gate).

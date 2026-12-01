@@ -72,4 +72,6 @@ python levels/L9_quantum_information_tools/L9_07_negativity_ppt_witness/qiskit_i
 Find a witness that detects |Ψ⁻⟩. Which three correlators does it need, and with which signs?
 
 ## What I learned
-_(Write your own notes here.)_
+- Detect entanglement in mixed states: a full test (PPT) and a cheap one (witness).
+- Bug to watch for: the axes of both qubits are swapped, which is the full transpose.
+- Testing: a full transpose looks like a valid state, so validity checks pass. Test the PPT code on a known entangled state, and cross-check it with an independent detector.

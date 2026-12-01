@@ -64,4 +64,6 @@ python levels/L6_variational_hybrid/L6_09_variational_classifier/qiskit_impl.py
 Train for 200 steps instead of 60. Does the test accuracy keep improving? Then change `TEACHER_W` and predict: will the model still learn it?
 
 ## What I learned
-_(Write your own notes here.)_
+- A trainable circuit as a binary classifier.
+- Bug to watch for: the training labels are shifted by one position (`np.roll`), so each input gets its neighbour's label.
+- Testing: training metrics are measured against the same broken labels, so they can't see a data-pipeline bug. Always keep a held-out test set built separately.

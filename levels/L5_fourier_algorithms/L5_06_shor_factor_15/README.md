@@ -113,4 +113,6 @@ The classical post-processing is the same plain Python (`fractions.Fraction`) in
 Factor 21 instead (harder): which a has an order that works, and how many counting qubits do you need? (Hint: a = 2 has order 6 mod 21; 6 does not divide 16, so the peaks are no longer exact.)
 
 ## What I learned
-_(Write your own notes here.)_
+- Factoring = order finding (phase estimation) + classical number theory.
+- Bug to watch for: step 5 is skipped. The fraction's denominator is taken as r with no check that aʳ ≡ 1.
+- Testing: the final answer can be right for the wrong reason. Check the intermediate result (the order), not only the output (the factors).

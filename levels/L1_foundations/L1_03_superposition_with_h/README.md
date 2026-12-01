@@ -47,4 +47,5 @@ Too tight a range and correct code fails by bad luck; too loose and bugs slip th
 Run with 10, 100 and 10,000 shots. How far from 50% are you each time?
 
 ## What I learned
-_(Write your own notes here.)_
+- Equal superposition gives random 50/50 results.
+- Bug to watch for: uses RY(π/4) instead of H. It looks like a "half rotation", but P(1) = sin²(π/8) ≈ 0.15, so you get ~85/15, not 50/50.

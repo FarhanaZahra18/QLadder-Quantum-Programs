@@ -89,4 +89,7 @@ python levels/L7_noise_hardware/L7_13_random_circuits_xeb/hardware.py
 Replace the CZ brickwork with CZs only between qubits 0 and 1. Predict first: N Σp² at depth 12, and whether XEB still works.
 
 ## What I learned
-_(Write your own notes here.)_
+- Score a device by how well its samples from random circuits match the ideal output probabilities.
+- Bug to watch for: the ideal probabilities are listed with the qubit order reversed (in Qiskit: forgetting `reverse_qargs()`).
+- Testing: a check that uses the same code for the expected and the actual result cannot see a mistake shared by both. Compare against an independent source. Some random circuits are nearly symmetric, so also use several circuits.
+- On IBM hardware the XEB score stayed above 0.9 up to depth 12; scoring with reversed bit order gave nonsense.

@@ -69,4 +69,6 @@ The three frameworks draw different random samples, so rejection rates differ a 
 How many shots would you need to catch the 0.04 angle error in about 90 % of runs? Predict how power grows with shots, then try 8000 and 16000.
 
 ## What I learned
-_(Write your own notes here.)_
+- Chi-square goodness of fit: when are sampled counts consistent with the expected distribution?.
+- Bug to watch for: dof = number of outcomes, forgetting the − 1.
+- Testing: a too-lenient test passes every "correct program" check. Check its calibration: p-values must be uniform under a correct program, and one known value must come out exactly.

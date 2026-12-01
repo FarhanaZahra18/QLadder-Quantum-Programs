@@ -88,4 +88,6 @@ Fisher information is computed by central differences (step 10⁻⁵) in all thr
 Add dephasing with the same rate on every qubit. Predict how the GHZ coherence decays compared with one qubit, and whether GHZ still wins for long times.
 
 ## What I learned
-_(Write your own notes here.)_
+- Entangled probes collect phase N times faster: quantum Fisher information N² instead of N.
+- Bug to watch for: the phase loop starts at qubit 1, so only N − 1 qubits sense the field.
+- Testing: "entanglement helps" is a weak property. Check the exact scaling, and include the N = 1 case, which an off-by-one loop breaks completely.

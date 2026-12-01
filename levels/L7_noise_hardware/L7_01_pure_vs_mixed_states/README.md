@@ -105,4 +105,7 @@ python levels/L7_noise_hardware/L7_01_pure_vs_mixed_states/hardware.py
 Mix \|0⟩ and \|+⟩ with p = 0.5. Predict the Bloch vector before running it. Which pure state has the same direction?
 
 ## What I learned
-_(Write your own notes here.)_
+- Density matrices: purity, Bloch-vector length, entropy.
+- Bug to watch for: the mixture uses p for both weights, so Tr(ρ) = 2p.
+- Testing: p = 0.5 is the symmetric case that hides weighting bugs. Check Tr(ρ) = 1 for every ρ you build, with unequal weights.
+- On IBM hardware pure states came out slightly mixed (purity 0.96-0.98) because of device noise.

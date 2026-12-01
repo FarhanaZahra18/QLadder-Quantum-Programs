@@ -82,4 +82,6 @@ python levels/L9_quantum_information_tools/L9_03_process_tomography/qiskit_impl.
 With the buggy code, what process fidelity do you expect for the identity channel? Predict, then check with `common.process_fidelity`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Rebuild an unknown channel as a Pauli transfer matrix and a Choi state.
+- Bug to watch for: the |+i⟩ input is prepared without its S gate, so it is |+⟩ again.
+- Testing: check that the rebuilt channel is completely positive, not only trace preserving. A wrong input state breaks positivity at once.

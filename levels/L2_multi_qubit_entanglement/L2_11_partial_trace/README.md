@@ -54,4 +54,5 @@ Lesson: test with inputs that break symmetry.
 Compute the reduced state of one qubit of the W state (L2-09). What is its purity? Is it more or less mixed than half a Bell pair?
 
 ## What I learned
-_(Write your own notes here.)_
+- Reduced density matrix; entangled halves are mixed.
+- Bug to watch for: mixes up "remove" and "keep", so the wrong qubit is traced out.

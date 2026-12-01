@@ -63,4 +63,5 @@ Same gates everywhere. Because results are converted to qubit-0-first, Bob's bit
 What happens if Bob only measures his own qubit, without Alice's? Can he learn anything about the message?
 
 ## What I learned
-_(Write your own notes here.)_
+- Send 2 classical bits with 1 qubit (using shared entanglement).
+- Bug to watch for: Alice's encoding table is swapped (X for m0, Z for m1).

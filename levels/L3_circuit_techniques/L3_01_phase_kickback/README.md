@@ -61,4 +61,5 @@ Qiskit's `Statevector.probabilities([0])` gives qubit 0's own probabilities, wha
 Replace the CNOT with a CZ and use target \|1⟩. Does the control flip? Why does CZ not need the target in \|−⟩?
 
 ## What I learned
-_(Write your own notes here.)_
+- A controlled gate can change the control, not the target.
+- Bug to watch for: the target meant to be |−⟩ is made with H only (X forgotten), giving |+⟩.

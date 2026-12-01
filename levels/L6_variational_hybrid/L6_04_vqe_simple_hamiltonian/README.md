@@ -69,4 +69,6 @@ python levels/L6_variational_hybrid/L6_04_vqe_simple_hamiltonian/qiskit_impl.py
 Add a second layer (CNOT, then RY·RY, 6 parameters). Does it still reach −3? Then try H = XX + YY + ZZ + 3·(Z0 + Z1): which state is the ground state now, and does the buggy ansatz find it?
 
 ## What I learned
-_(Write your own notes here.)_
+- Variational quantum eigensolver for the 2-qubit Heisenberg model.
+- Bug to watch for: the CNOT is missing, so the ansatz only makes product states and can't reach the singlet.
+- Testing: a smoothly converging VQE can still be wrong, because the ansatz limits what it can reach. Compare against the exact answer on a small case with an entangled ground state.

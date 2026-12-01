@@ -57,4 +57,5 @@ All three: controls first, target last.
 Build OR from Toffoli and X gates. (Hint: a OR b = NOT(NOT a AND NOT b).)
 
 ## What I learned
-_(Write your own notes here.)_
+- Doubly-controlled NOT = reversible AND.
+- Bug to watch for: one control is missing, so it's a CNOT from qubit 0. The case "1 AND 1 = 1" still comes out right, which is the one people usually check.

@@ -80,4 +80,6 @@ python levels/L3_circuit_techniques/L3_11_parameterised_circuits/qiskit_impl.py
 Add a third parameter λ as RZ(λ) at the end. Does ⟨Z⟩ depend on λ? Does ⟨X⟩?
 
 ## What I learned
-_(Write your own notes here.)_
+- Build once with symbols, bind many values; parameter-shift gradients.
+- Bug to watch for: θ and φ get each other's values.
+- Testing: if the observable is symmetric in the parameters, swapping them is invisible. Test an observable that isn't symmetric, at unequal values.

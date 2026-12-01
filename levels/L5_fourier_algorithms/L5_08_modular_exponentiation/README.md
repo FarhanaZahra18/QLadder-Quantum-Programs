@@ -122,4 +122,6 @@ python levels/L5_fourier_algorithms/L5_08_modular_exponentiation/qiskit_impl.py
 ×8 uses 9 controlled-SWAPs (3 left rotations). Rewrite it as **one right rotation** (3 controlled-SWAPs). Do the tests still pass?
 
 ## What I learned
-_(Write your own notes here.)_
+- Shor's "multiply by a mod 15" from real gates, no matrix.
+- Bug to watch for: the "× (−1)" step (X on every work qubit) is dropped, so ×7 becomes ×8, ×11 becomes ×4, ×13 becomes ×2 and ×14 becomes ×1.
+- Testing: an algorithm that only needs a *property* of a component (here, the order) can't detect a component that is wrong but shares that property. Test the component directly, as in L4-01.

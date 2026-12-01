@@ -100,4 +100,6 @@ python levels/L8_error_correction/L8_04_steane_7_qubit_code/qiskit_impl.py
 Apply X on q0 and X on q1 together. Predict first: the syndrome, the qubit that gets "fixed", and whether the logical state survives.
 
 ## What I learned
-_(Write your own notes here.)_
+- A stabiliser (CSS) code from the classical Hamming code: the syndrome spells the faulty qubit in binary.
+- Bug to watch for: the third stabiliser is measured on qubits 0, 2, 4, 5 instead of 0, 2, 4, 6.
+- Testing: before decoding errors, check that each stabiliser really is +1 on an error-free code state. It is the cheapest test and catches a wrong stabiliser at once.

@@ -59,4 +59,5 @@ python levels/L1_foundations/L1_10_bloch_sphere/plot_bloch.py
 Where on the sphere is the state made by RY(π/2) then P(π/2)? Predict, then check with `bloch_vector_angles`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Every qubit state is a point on a sphere.
+- Bug to watch for: Y and Z are swapped, so |0⟩ lands on the y axis. The vector still has length 1, so a "length = 1" check alone misses this bug; checking known states catches it.

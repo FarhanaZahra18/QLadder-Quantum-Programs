@@ -58,4 +58,5 @@ Lesson: test a gate on **several** input states, not just \|0⟩.
 Check that Y = *i*·X·Z by applying Z then X to \|1⟩ and comparing with Y\|1⟩.
 
 ## What I learned
-_(Write your own notes here.)_
+- Bit flips and phase (sign) flips.
+- Bug to watch for: a typo maps "X" to the Z gate. On |0⟩ alone it can look fine in some checks (Z|0⟩ = |0⟩), but the full table test catches it.

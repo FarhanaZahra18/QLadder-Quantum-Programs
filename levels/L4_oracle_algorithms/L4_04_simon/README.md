@@ -88,4 +88,6 @@ The classical solver is plain Python, the same in all three.
 With s = 101, which four y's can appear? Check them against the output for s = 101.
 
 ## What I learned
-_(Write your own notes here.)_
+- Find a hidden XOR period: quantum sampling + classical algebra.
+- Bug to watch for: the solver computes y·s without mod 2, so 1 + 1 = 2 counts as non-zero and the true s gets rejected.
+- Testing: in a hybrid algorithm the classical part can be wrong even when the quantum part is perfect. Test it on its own, with inputs where 1 + 1 actually happens.

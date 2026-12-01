@@ -80,4 +80,6 @@ Here the uniform A uses RY(π/2), not H. Both turn \|0⟩ into \|+⟩, and that'
 Change A so that a for {111} is about 0.25. How many rounds are needed now? Check with `common.optimal_k`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Grover for any starting state A|0⟩.
+- Bug to watch for: the reflection is copied from Grover. It uses H layers instead of A and A†, so it reflects about the uniform state, not about A|000⟩.
+- Testing: when code generalises a known algorithm, testing it only on the old special case can't catch bugs in the new, general part.

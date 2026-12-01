@@ -70,4 +70,6 @@ python levels/L3_circuit_techniques/L3_09_data_encoding/qiskit_impl.py
 Encode `[0.0, 1.0]` with x_max = 1 and then with x_max = 0.5. Which one makes 0.0 and 1.0 look the same, and why?
 
 ## What I learned
-_(Write your own notes here.)_
+- Three ways to load classical data into qubits.
+- Bug to watch for: an off-by-one loop (`range(len(a) - 1)`, or `a[:-1]` in PennyLane) never encodes the last feature, so that qubit stays |0⟩.
+- Testing: sparse or zero-padded test data hides off-by-one bugs at the edges. Also check that changing *every* input changes the output.

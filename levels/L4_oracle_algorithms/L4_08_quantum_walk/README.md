@@ -89,4 +89,6 @@ python levels/L4_oracle_algorithms/L4_08_quantum_walk/qiskit_impl.py
 Start the coin in \|0⟩ instead (remove the S gate and the first H). Predict which way the walker drifts, then check `position_probs(7)`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Coin + shift on a cycle: spreads like t, not √t.
+- Bug to watch for: the coin is tossed only on the first step. After that, each half of the walker keeps going in one direction: two spikes at ±t.
+- Testing: a property test ("spreads faster") can be passed by the wrong program, sometimes *better* than by the right one. Compare the whole output against an independent reference.

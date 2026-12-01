@@ -65,4 +65,6 @@ Qiskit also has `qc.mcx(controls, target, ctrl_state=...)` with the same little-
 With 3 controls, how many of the 8 patterns would hide this bug? (Hint: count the palindromes.)
 
 ## What I learned
-_(Write your own notes here.)_
+- An X that fires only on one exact control pattern.
+- Bug to watch for: the pattern is applied in reversed qubit order (Qiskit: not reversing for `ctrl_state`; PennyLane/Cirq: reversing when they shouldn't).
+- Testing: palindromic patterns (`111`, `101`, `0110`) give the same answer either way, so a test using only them passes the buggy code. Only an asymmetric pattern like `110` catches it. All-ones tests (the most common) can never catch it.

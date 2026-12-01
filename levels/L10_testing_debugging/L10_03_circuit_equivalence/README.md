@@ -83,4 +83,6 @@ Cirq builds the unitary only on the qubits a circuit uses, so every circuit gets
 Which single-qubit gate, added to CP(0.7), makes it equivalent to CRZ(0.7)? Predict the gate and the qubit, then add the pair and check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Two circuits do the same thing if their unitaries agree up to a global phase.
+- Bug to watch for: the checker compares the unitaries entry by entry.
+- Testing: include pairs that are equal only up to a global phase. Otherwise a checker that is too strict looks correct.

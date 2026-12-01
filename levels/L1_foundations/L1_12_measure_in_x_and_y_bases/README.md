@@ -64,4 +64,5 @@ python levels/L1_foundations/L1_12_measure_in_x_and_y_bases/qiskit_impl.py
 Measure the state made by RY(π/3) in all three bases. Compare with its Bloch vector from L1-10: P("0") = (1 + component) / 2 for each axis.
 
 ## What I learned
-_(Write your own notes here.)_
+- Basis change before measurement.
+- Bug to watch for: the Y-basis rotation forgets S† and only applies H, which is actually the X basis. |+i⟩ gives 50/50 instead of a certain "0".

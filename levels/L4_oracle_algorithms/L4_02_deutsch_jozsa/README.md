@@ -93,4 +93,7 @@ python levels/L4_oracle_algorithms/L4_02_deutsch_jozsa/hardware.py
 Write a new balanced oracle that is not a parity and not the one above (hint: x1 ⊕ (x0·x2)). Check that P(000) = 0.
 
 ## What I learned
-_(Write your own notes here.)_
+- Constant vs balanced on n bits with one query.
+- Bug to watch for: the second H layer is forgotten. The inputs are measured before interference happens, so P(000) = 1/8 for every f and the classifier always says "balanced".
+- Testing: a classifier that always gives the same answer passes every test drawn from that one class. Test every class, and especially the one that should give the opposite result.
+- On IBM hardware all six functions were classified correctly with one query; the Toffoli-based one was least clean.

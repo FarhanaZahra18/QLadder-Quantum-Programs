@@ -92,4 +92,6 @@ python levels/L9_quantum_information_tools/L9_04_classical_shadows/qiskit_impl.p
 How many snapshots would ZZZ need on GHZ for an error bar of 0.01? Use the 3^weight rule, then check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Random single-qubit Pauli measurements: one data set estimates many observables.
+- Bug to watch for: the Y-basis rotation forgets S† before H, so "Y" snapshots really measure X.
+- Testing: compute the estimator's exact average from the setting probabilities. It checks unbiasedness without any sampling noise.

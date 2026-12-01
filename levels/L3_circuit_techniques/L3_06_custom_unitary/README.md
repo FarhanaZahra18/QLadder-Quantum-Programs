@@ -75,4 +75,6 @@ Because PennyLane accepts non-unitary matrices, all three implementations check 
 Is CZ symmetric in its two qubits? Check with `common.swap_qubit_order`, then predict whether it would catch the bug.
 
 ## What I learned
-_(Write your own notes here.)_
+- Turn any unitary matrix into a gate.
+- Bug to watch for: the matrix is put on the qubits in the wrong order (Qiskit: list not reversed; PennyLane/Cirq: list reversed when it shouldn't be). q0 and q1 swap roles, so controlled-V becomes "control q1, target q0".
+- Testing: gates that look the same with qubits swapped (SWAP, iSWAP, CZ) can't catch an ordering bug. Test with an asymmetric gate.

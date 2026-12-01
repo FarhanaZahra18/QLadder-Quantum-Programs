@@ -65,4 +65,6 @@ python levels/L4_oracle_algorithms/L4_06_grover_3_qubits/plot_success.py
 Run `plot_success.py`. Then mark 4 of the 8 items (M = N/2). What is θ, and why can Grover not help at all?
 
 ## What I learned
-_(Write your own notes here.)_
+- Success rises, peaks, then falls: choose k from N and M.
+- Bug to watch for: the iteration count uses √N instead of √(N/M), i.e. it assumes one marked item.
+- Testing: "too many iterations" is worse than too few. Test with more than one marked item, because single-solution tests are the norm and hide this.

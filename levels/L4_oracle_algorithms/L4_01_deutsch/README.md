@@ -75,4 +75,6 @@ Why the end-to-end test can't see it: at that point x is in \|−⟩, and X\|−
 Write the oracle for f(x) = x as a *phase* oracle (no answer qubit): which single gate on q0 does it?
 
 ## What I learned
-_(Write your own notes here.)_
+- Constant or balanced? One oracle query instead of two.
+- Bug to watch for: the `not` oracle forgets its final X, so it does |x⟩|y⟩ → |NOT x⟩|y ⊕ f(x)⟩.
+- Testing: a correct final answer doesn't prove the parts are correct. Unit-test the oracle on its own.

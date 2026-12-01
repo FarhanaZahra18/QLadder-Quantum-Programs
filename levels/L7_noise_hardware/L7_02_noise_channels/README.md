@@ -89,4 +89,7 @@ python levels/L7_noise_hardware/L7_02_noise_channels/hardware.py
 Apply phase flip with p = 0.5 to \|+⟩. Predict the Bloch vector first. Is the result the same as depolarising with p = 0.75?
 
 ## What I learned
-_(Write your own notes here.)_
+- Bit flip, phase flip and depolarising noise as Kraus operators; error rate.
+- Bug to watch for: depolarising gives each Pauli probability p instead of p/3, so the probabilities add up to 1 + 2p.
+- Testing: check Σ K†K = I (or Tr ρ = 1) for every channel you write. Some frameworks check for you; Qiskit's `evolve` does not.
+- On IBM hardware each channel, built as a mix of real I/X/Y/Z runs, matched its predicted shrink factors.

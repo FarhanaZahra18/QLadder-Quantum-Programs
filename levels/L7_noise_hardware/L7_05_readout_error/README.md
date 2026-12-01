@@ -100,4 +100,7 @@ python levels/L7_noise_hardware/L7_05_readout_error/hardware.py
 Mitigate using the model matrix `common.confusion()` instead of the measured A. Then use the buggy model's measurements with the correct model matrix. Predict first: which combination fails?
 
 ## What I learned
-_(Write your own notes here.)_
+- Wrong measurement results, and how to undo them with a calibration matrix.
+- Bug to watch for: the model swaps the two flip probabilities (0 → 1 with 8 %, 1 → 0 with 2 %).
+- Testing: mitigation that "works perfectly" can hide a wrong noise model, because it corrects whatever it measured. Check the model itself against the specification.
+- On IBM hardware readout mitigation fixed readout error only; gate errors remained.

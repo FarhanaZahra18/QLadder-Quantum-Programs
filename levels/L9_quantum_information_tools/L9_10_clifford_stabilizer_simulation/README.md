@@ -67,4 +67,6 @@ Groups are compared after row reduction, since different generator sets can give
 Track the stabilizer of |0⟩ by hand through H, S, H, S. Which sign rules fire, and where?
 
 ## What I learned
-_(Write your own notes here.)_
+- Gottesman–Knill: Clifford circuits are simulated by tracking n Pauli strings, not 2ⁿ amplitudes.
+- Bug to watch for: the S rule forgets r ^= x·z, so S maps Y to +X instead of −X.
+- Testing: in stabilizer simulators the signs carry the measurement outcomes. Compare signed groups, not just Pauli letters, and include a circuit where S acts on Y.

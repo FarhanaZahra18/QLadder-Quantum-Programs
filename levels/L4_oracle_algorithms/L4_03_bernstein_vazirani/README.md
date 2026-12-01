@@ -87,4 +87,7 @@ python levels/L4_oracle_algorithms/L4_03_bernstein_vazirani/hardware.py
 Find the 5-bit secret `01101` with one query. How many queries would a classical program need?
 
 ## What I learned
-_(Write your own notes here.)_
+- Find a hidden bitstring with one query.
+- Bug to watch for: the bits are read in the wrong order (Qiskit: keys not reversed; PennyLane/Cirq: reversed when they shouldn't be).
+- Testing: bit order is an easy mistake in Qiskit, and it has come up throughout this dataset (L3-02, L3-06). Always include at least one asymmetric test input (here, one with a single 1 at the end).
+- On IBM hardware every secret was recovered in one query; longer secrets need more CNOTs, so P(secret) drops.

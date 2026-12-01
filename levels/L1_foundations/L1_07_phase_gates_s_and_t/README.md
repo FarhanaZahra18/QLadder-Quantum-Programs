@@ -57,4 +57,5 @@ This is a key lesson for quantum testing: some bugs are invisible to measurement
 Apply T four times to \|1⟩. Which single gate gives the same result?
 
 ## What I learned
-_(Write your own notes here.)_
+- Relative phase, invisible to measurement.
+- Bug to watch for: S† written as S. The sign of the phase is wrong (+*i* instead of −*i*), but probabilities are identical, so any test that only looks at counts passes.

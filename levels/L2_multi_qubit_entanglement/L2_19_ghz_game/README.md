@@ -65,4 +65,5 @@ In mutation testing this is called an **equivalent mutant**: a code change that 
 Play the game with a Bell-free strategy: all three players always answer 0. Which questions do they win?
 
 ## What I learned
-_(Write your own notes here.)_
+- Entanglement wins a game that classical players can't.
+- Bug to watch for: the input-to-basis mapping is inverted (Y on input 0, X on input 1).

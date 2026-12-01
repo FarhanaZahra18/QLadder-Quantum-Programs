@@ -66,4 +66,6 @@ python levels/L9_quantum_information_tools/L9_11_mps_simulation/qiskit_impl.py
 Without running it: what bond dimensions does a 10-qubit W state need? Check with the MPS code (build it from RY and CNOT on neighbours).
 
 ## What I learned
-_(Write your own notes here.)_
+- Tensor networks: store a state as one small tensor per qubit; size is set by entanglement.
+- Bug to watch for: the two-qubit gate is contracted with qubits k and k+1 exchanged, so CNOT runs with control and target swapped.
+- Testing: symmetric gates cannot reveal qubit-order bugs. Include an asymmetric gate such as CNOT, and compare full states, not only bond sizes.

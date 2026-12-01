@@ -79,4 +79,6 @@ python levels/L6_variational_hybrid/L6_03_pauli_grouping/qiskit_impl.py
 Add the term 0.1·ZZZZ. Which group does it join? Then add 0.1·YYYY: how many circuits now?
 
 ## What I learned
-_(Write your own notes here.)_
+- Fewer circuits per Hamiltonian: measure qubit-wise commuting terms together.
+- Bug to watch for: terms are grouped when they commute as operators, not qubit-wise.
+- Testing: a grouping bug only shows when the mixed-up terms have different values. Check the grouping rule itself, not just the final number on simple states.

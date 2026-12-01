@@ -85,4 +85,7 @@ python levels/L4_oracle_algorithms/L4_05_grover_2_qubits/hardware.py
 Mark \|01⟩ instead. Which X gates does the oracle need? Predict the circuit before running it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Oracle marks the answer, diffusion amplifies it.
+- Bug to watch for: the diffusion forgets its two H layers. It then reflects about |00⟩ instead of about the mean, and nothing is amplified: every outcome stays at 25%.
+- Testing: weak thresholds and tie-breaking can make a total failure look like success. Use the strongest oracle you know: here, the exact probability 1.
+- On IBM hardware the marked item came out with P = 0.95-0.98 (ideal 1) for all four choices.

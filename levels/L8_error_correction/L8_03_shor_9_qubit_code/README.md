@@ -84,4 +84,6 @@ python levels/L8_error_correction/L8_03_shor_9_qubit_code/qiskit_impl.py
 Put a Z error on q0 and a Z error on q1 (same block). Predict first: corrected or not?
 
 ## What I learned
-_(Write your own notes here.)_
+- Nest the phase-flip and bit-flip codes to correct any single-qubit error.
+- Bug to watch for: `ORDER = ("inner", "outer")`, so the codes are nested the wrong way round (and undone in the matching wrong order).
+- Testing: for a code, test every qubit with every error type and with superposition states. Errors on "most" qubits passing proves little.

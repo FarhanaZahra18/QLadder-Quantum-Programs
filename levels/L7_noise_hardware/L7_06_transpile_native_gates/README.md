@@ -87,4 +87,7 @@ Transpiling is most developed in Qiskit. PennyLane and Cirq need more manual ste
 Change the device to a triangle (add (0, 2) to `COUPLING`). Predict first: how many two-qubit gates does each framework need now, and which buggy test still fails?
 
 ## What I learned
-_(Write your own notes here.)_
+- Rewrite a circuit into a device's native gates and fit it to the device's qubit connections.
+- Bug to watch for: the compiler gets the native gate set but not the coupling map.
+- Testing: a simulator accepts circuits that hardware rejects. Check device constraints directly instead of relying on simulated output.
+- On IBM hardware the native two-qubit gate is CZ, not CX: the compiled circuit used 10 CZs.

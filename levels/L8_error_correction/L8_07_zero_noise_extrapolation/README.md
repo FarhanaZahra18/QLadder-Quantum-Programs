@@ -84,4 +84,7 @@ python levels/L8_error_correction/L8_07_zero_noise_extrapolation/hardware.py
 Use λ = 1, 3, 5, 7 with a cubic Richardson fit. Predict first: does the error get smaller, and what happens to shot noise?
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure at deliberately increased noise, then extrapolate the result back to zero noise.
+- Bug to watch for: only the CNOTs are folded; one-qubit gates are not.
+- Testing: test a mitigation method with the full noise model. A simplified noise model can hide exactly the noise that a bug forgets to scale.
+- On IBM hardware ZNE removed about three quarters of the error; what remained was mostly readout error.

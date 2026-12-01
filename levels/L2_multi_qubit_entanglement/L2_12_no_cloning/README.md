@@ -53,4 +53,5 @@ Like L1-11, this is a weak test oracle: it passes things that aren't true. Compa
 Is a state you **know** (say, you prepared \|+⟩ yourself) clonable? Why doesn't that contradict the theorem?
 
 ## What I learned
-_(Write your own notes here.)_
+- You can't copy an unknown quantum state.
+- Bug to watch for: the *check* is wrong, not the circuit. It only compares each qubit's Z-basis probabilities.

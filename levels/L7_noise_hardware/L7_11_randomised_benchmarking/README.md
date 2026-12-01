@@ -93,4 +93,7 @@ python levels/L7_noise_hardware/L7_11_randomised_benchmarking/hardware.py
 Set λ = 0.05. Predict first: p, r, and P(0) at m = 25.
 
 ## What I learned
-_(Write your own notes here.)_
+- Measure the average error per gate with random Clifford sequences that should undo themselves.
+- Bug to watch for: the recovery is computed from C1 C2 … Cm instead of Cm … C1.
+- Testing: a test with a single element cannot catch an ordering mistake. Use at least two non-commuting elements.
+- On IBM hardware the error per Clifford was about 2.7e-4, within a factor of 2 of IBM's calibration.

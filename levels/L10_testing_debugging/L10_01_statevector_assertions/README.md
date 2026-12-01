@@ -69,4 +69,6 @@ A PennyLane device with a seed gives different counts on each call, so a new dev
 With 100 shots instead of 1000, how far from 68 counts of 00 can a correct run land before the 5σ check fails? Predict, then check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Exact checks on the simulator, statistical checks on sampled counts.
+- Bug to watch for: the counts check demands counts == round(shots × p).
+- Testing: a test that a correct program cannot pass is also a bug. Check that your assertions accept the correct program, not only that they reject wrong ones.

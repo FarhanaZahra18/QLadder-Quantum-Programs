@@ -74,4 +74,6 @@ python levels/L6_variational_hybrid/L6_15_trotterisation/qiskit_impl.py
 Change the step to the second-order (symmetric) formula: half an X step, a ZZ step, half an X step. Predict first: how much smaller does 1 − F get when n doubles?
 
 ## What I learned
-_(Write your own notes here.)_
+- Simulate exp(−iHt) for the transverse-field Ising model with a product formula.
+- Bug to watch for: each step uses dt = T instead of T/n, so n steps evolve for n·T.
+- Testing: the simplest settings (one step, a trivial Hamiltonian) are exactly the ones where this kind of bug disappears. Test a convergence trend against an exact answer.

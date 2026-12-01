@@ -69,4 +69,6 @@ This is a classic bug in classical code too: the quantum part is perfect, the po
 How many bits do you need for a random number from 1 to 100? What fraction of draws will be rejected?
 
 ## What I learned
-_(Write your own notes here.)_
+- True randomness from superposition, and fair ranges.
+- Bug to watch for: maps 0–7 onto 1–6 with `value % 6`. Since 6 → 0 and 7 → 1, the faces 1 and 2 come up twice as often (2/8 instead of 1/6).
+- On IBM hardware the bits were close to fair: each qubit gave P(1) within 0.01 of 0.5.

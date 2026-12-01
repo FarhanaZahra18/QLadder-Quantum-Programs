@@ -69,4 +69,6 @@ It still produces a random-looking 50/50, so you have to check **which** outcome
 Add an X on qubit 1 before measuring. Which outcomes do you see now? Is the state still entangled?
 
 ## What I learned
-_(Write your own notes here.)_
+- Entanglement: perfectly correlated randomness.
+- Bug to watch for: H on qubit 1 instead of qubit 0. The control stays |0⟩, so the CNOT never fires.
+- On IBM hardware about 2 % of shots disagreed (01 or 10), from gate and readout errors.

@@ -87,4 +87,6 @@ Only basis inputs are used here, so each output is a single bitstring.
 Remove step 5 from the full adder. Are the sum and carry still right? What is left in b, and why does L3-03 care?
 
 ## What I learned
-_(Write your own notes here.)_
+- Reversible addition with Toffoli (AND) and CNOT (XOR).
+- Bug to watch for: steps 3 and 4 of the full adder are swapped, so the carry is computed from the sum instead of cin.
+- Testing: a gate-order bug can hide behind "obvious" small cases. Test the whole truth table when it is this small.

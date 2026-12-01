@@ -55,4 +55,5 @@ Qiskit's `Operator` uses little-endian order too, so we call `reverse_qargs()` t
 What is CP(π)? Compare `unitary("cp", phi=np.pi)` with `unitary("cz")`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Phase on |11⟩; CZ is symmetric; CNOT = H·CZ·H.
+- Bug to watch for: the H gates around the target are missing, so you get CZ where you meant CNOT.

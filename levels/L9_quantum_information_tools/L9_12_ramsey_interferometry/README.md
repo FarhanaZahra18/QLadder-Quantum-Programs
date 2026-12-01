@@ -79,4 +79,6 @@ Phase damping λ = 1 − e^(−2t/T2) makes the coherence √(1 − λ) = e^(−
 With 400 shots per point, would you rather measure 25 times between 0 and 12 µs, or 25 times between 0 and 30 µs? Predict which gives the smaller error in Δ, then try both.
 
 ## What I learned
-_(Write your own notes here.)_
+- Sense a frequency shift as a phase that grows with time, and measure T2 on the way.
+- Bug to watch for: the sin readout uses S instead of S†, so it measures −sin Δt.
+- Testing: test a sensing protocol on a known signal of each sign. A wrong rotation direction keeps every magnitude right.

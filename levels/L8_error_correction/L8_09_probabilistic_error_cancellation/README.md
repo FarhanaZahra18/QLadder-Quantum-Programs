@@ -74,4 +74,6 @@ python levels/L8_error_correction/L8_09_probabilistic_error_cancellation/qiskit_
 Double both noise rates. Predict γ_total and how many samples you need for the same error bar.
 
 ## What I learned
-_(Write your own notes here.)_
+- Undo known noise on average with a quasi-probability mix of Pauli insertions, paid for in samples.
+- Bug to watch for: the sampled Pauli is inserted only after CNOT noise. At the RY locations it is skipped, but its sign and γ are still counted.
+- Testing: a small bias hides inside the error bar. Switch noise sources off one at a time, and test a single inserted Pauli without sampling.

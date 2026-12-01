@@ -89,4 +89,7 @@ python levels/L7_noise_hardware/L7_14_quantum_volume/hardware.py
 Set the noise to 0.05 per block. Predict first: which widths pass, and what is QV?
 
 ## What I learned
-_(Write your own notes here.)_
+- One-number device benchmark: the largest square random circuit the device runs reliably.
+- Bug to watch for: the permutation is ignored, so every layer pairs 0-1 and 2-3.
+- Testing: a statistical score can look perfect while the circuit structure is wrong. Check the structure directly (which qubits interact).
+- On IBM hardware widths 2-4 all passed (Quantum Volume ≥ 16 in this test), even with about 31 CZs at width 4.

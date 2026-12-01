@@ -119,4 +119,6 @@ python levels/L5_fourier_algorithms/L5_05_quantum_counting/qiskit_impl.py
 With t = 4 counting qubits, which values of M are counted wrongly? (Hint: compute 8·sin²(π·m/16) for the nearest m.)
 
 ## What I learned
-_(Write your own notes here.)_
+- Count marked items: phase estimation on the Grover operator.
+- Bug to watch for: only 3 counting qubits instead of 5. The phase is then too coarse to tell neighbouring values of M apart.
+- Testing: the usual examples (none marked, one marked, half marked, all marked) all pass. Precision bugs only show up for "in-between" values, so test the whole range.

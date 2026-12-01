@@ -86,4 +86,7 @@ python levels/L7_noise_hardware/L7_09_circuit_cutting/hardware.py
 Set b = 0. Predict first: which upstream values become 0, and does the X term still matter?
 
 ## What I learned
-_(Write your own notes here.)_
+- Split a circuit into smaller fragments by cutting a wire, then recombine the fragment results.
+- Bug to watch for: the four terms are averaged (factor ¼) instead of using the identity's factor ½.
+- Testing: a test whose expected value is 0 cannot catch a wrong scale factor. Use cases with a large nonzero answer.
+- On IBM hardware the cut circuit reproduced the uncut result (-0.752 vs -0.754); both were pulled towards 0 by noise.

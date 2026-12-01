@@ -73,4 +73,6 @@ python levels/L9_quantum_information_tools/L9_02_state_tomography/qiskit_impl.py
 Rebuild |+i⟩ ⊗ |0⟩ (S·H on q0) with the buggy code. Predict the reconstructed state before you run it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Rebuild a two-qubit density matrix from measurements in the 9 Pauli settings.
+- Bug to watch for: only the X and Z bases are measured (4 settings), so every expectation with a Y is taken as 0.
+- Testing: test tomography on a state with Y correlations or complex amplitudes. A real product state cannot tell 4 settings from 9.

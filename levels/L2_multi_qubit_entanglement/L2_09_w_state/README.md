@@ -60,4 +60,5 @@ None of them has a one-line "control on 0", so we wrap the control in X gates (Q
 Measure qubit 2 of the W state and get **1**. What state are qubits 0 and 1 in now? Is it entangled?
 
 ## What I learned
-_(Write your own notes here.)_
+- A different kind of 3-qubit entanglement.
+- Bug to watch for: uses cos(θ/2) = √(1/3) instead of √(2/3), an easy mix-up. You still see only 100, 010 and 001, so it *looks* like a W state, but "100" appears ~2/3 of the time instead of 1/3.

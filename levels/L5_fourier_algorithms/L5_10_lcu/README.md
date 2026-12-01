@@ -87,4 +87,6 @@ python levels/L5_fourier_algorithms/L5_10_lcu/qiskit_impl.py
 Make the Z coefficient negative (M = 1.0·I + 0.6·X + 0.3·Y − 0.1·Z). PREPARE needs aᵢ ≥ 0: where can the minus sign go instead? What is λ now?
 
 ## What I learned
-_(Write your own notes here.)_
+- Prepare–select–unprepare: apply a non-unitary M = Σ aᵢUᵢ.
+- Bug to watch for: PREPARE loads amplitudes ∝ aᵢ instead of √aᵢ. The circuit then encodes Σ aᵢ²Uᵢ / Σ aⱼ², not M/λ.
+- Testing: symmetric test data (equal weights, one term) hides weighting bugs, and a loose fidelity threshold hides small errors. Use unequal coefficients and exact checks.

@@ -59,4 +59,5 @@ Notice: at φ = π/2 the correct and buggy versions give the **same** 50/50, so 
 Replace P(φ) with Z between the two H gates. Without running it, predict the result. Then check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Amplitudes add up or cancel.
+- Bug to watch for: the second H is missing, so the paths never recombine. It's always 50/50 whatever φ is: the phase has no effect.

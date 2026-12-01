@@ -64,4 +64,6 @@ python levels/L9_quantum_information_tools/L9_05_entropy_schmidt/qiskit_impl.py
 For cos(θ/2)|00⟩ + sin(θ/2)|11⟩, which θ gives exactly 0.5 bits? Predict roughly, then find it numerically.
 
 ## What I learned
-_(Write your own notes here.)_
+- Von Neumann entropy of a reduced state measures the entanglement of a pure state.
+- Bug to watch for: the entropy uses `np.log` instead of `np.log2`, so it is in nats (× 0.693).
+- Testing: a unit mismatch keeps zeros and orderings. Pin one known non-zero value, and check which base the reference library uses.

@@ -79,4 +79,6 @@ python levels/L8_error_correction/L8_05_repetition_code_threshold/qiskit_impl.py
 For d = 4 (even), what should the decoder do with two 1s and two 0s? Predict P_L at p = 0.1 for both tie rules.
 
 ## What I learned
-_(Write your own notes here.)_
+- A longer code helps only below the threshold; overhead is d physical qubits per logical bit.
+- Bug to watch for: the decoder returns 1 when `sum(bits) > d//2 - 1`, so d//2 ones already count as a majority.
+- Testing: a decoder bug can keep every trend right. Test both logical states and compare with the exact formula, not only "bigger is better".

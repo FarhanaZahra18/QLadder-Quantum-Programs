@@ -56,4 +56,5 @@ This is a bug in the *test*, not in the circuit, and a known pitfall in quantum 
 Is −\|1⟩ the same physical state as \|1⟩? Is (\|0⟩ − \|1⟩)/√2 the same as (\|0⟩ + \|1⟩)/√2? Explain the difference.
 
 ## What I learned
-_(Write your own notes here.)_
+- Which phase can be measured.
+- Bug to watch for: the oracle uses `np.allclose(a, b)`. It reports |+⟩ and e^(iπ/4)|+⟩ as different: a false alarm that would flag a correct program as buggy.

@@ -71,4 +71,6 @@ All three built-in fidelities use the squared convention, as here.
 Compute T between |0⟩ and |+⟩ by hand. What is the best probability of telling them apart with one measurement?
 
 ## What I learned
-_(Write your own notes here.)_
+- Two ways to say how close two states are, and how they bound each other.
+- Bug to watch for: the inner square root and the square are dropped, so the code returns Tr(ρσ).
+- Testing: formulas for mixed states need mixed-state tests. Pure examples alone cannot tell Tr(ρσ) from the fidelity.

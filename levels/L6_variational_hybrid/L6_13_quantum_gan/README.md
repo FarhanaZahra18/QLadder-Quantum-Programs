@@ -78,4 +78,6 @@ python levels/L6_variational_hybrid/L6_13_quantum_gan/qiskit_impl.py
 Change the target to [0.25, 0.25, 0.25, 0.25]. Predict first: which generator angles reach it? Then try [0.5, 0, 0, 0.5] (a Bell-like distribution): can this generator make it?
 
 ## What I learned
-_(Write your own notes here.)_
+- A generator circuit learns a distribution by playing against a discriminator.
+- Bug to watch for: the generator step computes the new angles but returns the old ones.
+- Testing: in a two-player training loop, one player improving is not progress. Check that each player's parameters actually change, and measure the goal (here, distance to the real distribution) directly.

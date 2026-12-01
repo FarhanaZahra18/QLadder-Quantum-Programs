@@ -79,4 +79,6 @@ python levels/L5_fourier_algorithms/L5_01_quantum_fourier_transform/qiskit_impl.
 Apply the QFT to \|000⟩ by hand: why is every amplitude exactly 1/√8? Then predict the peaks for a period-8 input (just \|000⟩ again).
 
 ## What I learned
-_(Write your own notes here.)_
+- The DFT on amplitudes, built from H, controlled phases and swaps.
+- Bug to watch for: the final SWAPs are left out, so the output bits come out reversed (the matrix is the DFT with its rows bit-reversed).
+- Testing: the QFT's work is all in the *phases*, and every basis input gives a uniform distribution. Test it with inputs whose output is *not* uniform (periodic states), or compare the matrix.

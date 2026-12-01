@@ -66,4 +66,6 @@ python levels/L9_quantum_information_tools/L9_06_mutual_information_relative_ent
 For the classically correlated state, apply H to both qubits and measure again in Z. Predict the classical MI and I(A:B) before you run it.
 
 ## What I learned
-_(Write your own notes here.)_
+- From Shannon to quantum entropies: total correlation between two qubits.
+- Bug to watch for: I(A:B) = S(A) + S(B) + S(AB).
+- Testing: for pure states, S(AB) = 0, so any sign in front of it passes. Test entropy formulas on globally mixed states.

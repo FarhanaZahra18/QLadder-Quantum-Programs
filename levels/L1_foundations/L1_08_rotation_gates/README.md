@@ -55,4 +55,5 @@ Cirq warning: `cirq.Y**t` is **not** the same as `cirq.ry(t*pi)`. They differ by
 Find the angle θ that gives P(1) = 0.25. (Answer in the tests: `test_quarter_probability_angle`.)
 
 ## What I learned
-_(Write your own notes here.)_
+- Turning the qubit by any angle.
+- Bug to watch for: passes 90 (degrees) to a gate that expects radians. RY(90 rad) gives P(1) ≈ 0.72 instead of 0.5.

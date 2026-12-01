@@ -72,4 +72,6 @@ python levels/L3_circuit_techniques/L3_10_arbitrary_state_prep/qiskit_impl.py
 Which target would need complex phases: `[1, 1j]/√2` or `[1, -1]/√2`? Which one can this circuit prepare?
 
 ## What I learned
-_(Write your own notes here.)_
+- Build any real-amplitude state from a tree of controlled-RY rotations.
+- Bug to watch for: the angle tree is built from |v| instead of v, so every amplitude comes out positive.
+- Testing: probabilities can't see signs or phases. A state-prep test must compare amplitudes (or fidelity) and include negative values.

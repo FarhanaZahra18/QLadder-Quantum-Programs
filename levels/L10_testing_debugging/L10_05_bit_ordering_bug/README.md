@@ -68,4 +68,6 @@ python levels/L10_testing_debugging/L10_05_bit_ordering_bug/qiskit_impl.py
 With 3 qubits and X on q0 only, write down the Qiskit key, the PennyLane key and the Qiskit state index. Then check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Endianness: each framework writes bitstrings and state indices in its own order.
+- Bug to watch for: Qiskit keys are not reversed; PennyLane and Cirq keys are reversed out of Qiskit habit.
+- Testing: symmetric test states cannot reveal ordering bugs. Always include a state that treats the qubits differently, such as X on q0 only.

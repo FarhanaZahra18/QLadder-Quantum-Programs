@@ -71,4 +71,6 @@ python levels/L6_variational_hybrid/L6_14_quantum_autoencoder/qiskit_impl.py
 Add the input \|01⟩ (outside the family) to the test states. Predict first: what reconstruction fidelity will the trained autoencoder give, and why?
 
 ## What I learned
-_(Write your own notes here.)_
+- Compress quantum states into fewer qubits and decode them again.
+- Bug to watch for: the decoder acts on the old trash qubit q1 instead of a fresh |0⟩.
+- Testing: a result that is perfect even without training is a warning sign. Always run a control (untrained or random parameters) that should fail.

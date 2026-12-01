@@ -74,4 +74,6 @@ python levels/L8_error_correction/L8_02_phase_flip_code/qiskit_impl.py
 Put an X error (not Z) on q1. Predict first: what does the phase-flip code do with it, for θ = 0 and θ = π/2?
 
 ## What I learned
-_(Write your own notes here.)_
+- Protect one qubit against a Z (phase) error: the bit-flip code in the Hadamard basis.
+- Bug to watch for: the H basis change is left out, so the circuit is the bit-flip code.
+- Testing: a phase error is invisible on computational basis states. Test with superpositions.

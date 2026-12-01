@@ -74,4 +74,6 @@ Mid-circuit measurement with classical feed-forward is not used: each branch's a
 Which single angle set turns the chain into the identity on |ψ⟩ (up to a global phase)? Predict, then check with `common.target_unitary`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Cluster states, and computing by single-qubit measurements with feed-forward.
+- Bug to watch for: θ₂ is not flipped when m₁ = 1.
+- Testing: feed-forward bugs live in the unlucky branches. Test every measurement outcome, not only the all-zero one.

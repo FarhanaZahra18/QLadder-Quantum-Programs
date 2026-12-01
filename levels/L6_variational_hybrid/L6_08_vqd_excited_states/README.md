@@ -68,4 +68,6 @@ python levels/L6_variational_hybrid/L6_08_vqd_excited_states/qiskit_impl.py
 Set β = 2.0. Predict first: which level goes wrong, and why? (Hint: compare β with E2 − E0.)
 
 ## What I learned
-_(Write your own notes here.)_
+- Beyond the ground state: penalise overlap with the states already found.
+- Bug to watch for: the penalty is dropped, so every "excited" level is just VQE again from a different start.
+- Testing: "the answer is a valid eigenvalue" is a weak oracle: E0 is one too. Check that the levels are different and orthogonal.

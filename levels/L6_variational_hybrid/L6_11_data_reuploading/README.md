@@ -68,4 +68,6 @@ python levels/L6_variational_hybrid/L6_11_data_reuploading/qiskit_impl.py
 Set `LAYERS = 2`. Predict first: what is the highest frequency now? Can it still learn sign(sin 3x)?
 
 ## What I learned
-_(Write your own notes here.)_
+- Encode the data many times: more uploads, more expressive model.
+- Bug to watch for: x is uploaded only in the first layer (`UPLOAD_LAYERS = [0]`).
+- Testing: an easy task can't tell a weak model from a strong one. Test with a target that actually needs the claimed capacity.

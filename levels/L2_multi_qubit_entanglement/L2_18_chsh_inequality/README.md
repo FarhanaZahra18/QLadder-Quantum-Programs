@@ -72,4 +72,6 @@ python levels/L2_multi_qubit_entanglement/L2_18_chsh_inequality/hardware.py
 Use \|Ψ−⟩ instead of \|Φ+⟩ (see L2-07). What's E(a, b) now, and which angles give S = −2√2?
 
 ## What I learned
-_(Write your own notes here.)_
+- Entanglement beats every classical explanation.
+- Bug to watch for: Bob's second angle has the wrong sign (−π/4 instead of 3π/4).
+- On IBM hardware S = 2.67: well above the classical limit 2, below the ideal 2.83 because of noise.

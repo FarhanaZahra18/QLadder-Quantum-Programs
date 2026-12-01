@@ -69,4 +69,6 @@ Hypothesis settings: `derandomize=True` (same inputs on every run), `database=No
 Write the property ⟨X₀Y₁⟩ = sin θ sin φ. Does it catch the bug on its own? Is there a wrong program it would miss?
 
 ## What I learned
-_(Write your own notes here.)_
+- Let Hypothesis draw many random inputs and check properties, instead of a few hand-picked cases.
+- Bug to watch for: RZ(−φ) instead of RZ(φ).
+- Testing: a property that holds for wrong programs too is too weak. Ask what a wrong program would still satisfy, and pin the result exactly at least once, as the state property does.

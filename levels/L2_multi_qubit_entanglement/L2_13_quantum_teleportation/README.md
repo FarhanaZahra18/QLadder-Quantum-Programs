@@ -88,4 +88,6 @@ It works whenever m0 = m1 and fails otherwise, so about **half the shots fail**:
 Remove Bob's corrections entirely. What does Bob's check show now? Why is it exactly 50% for some states?
 
 ## What I learned
-_(Write your own notes here.)_
+- Move a quantum state using a Bell pair + 2 classical bits.
+- Bug to watch for: Bob's X and Z are wired to the wrong bits (X on m0, Z on m1).
+- On IBM hardware teleportation worked with real mid-circuit measurements; the ~4 % loss came mostly from those measurements.

@@ -56,4 +56,5 @@ Eve's interception is a **mid-circuit measurement** with no classical control af
 Make Eve intercept only 20% of the qubits. What error rate do you expect? Check it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Share a secret key; eavesdroppers leave fingerprints.
+- Bug to watch for: keeps every round, including those with mismatched bases. Bob's bit is a coin flip there, so the error rate is ~25% with no eavesdropper: a false alarm that would make Alice and Bob reject every key.

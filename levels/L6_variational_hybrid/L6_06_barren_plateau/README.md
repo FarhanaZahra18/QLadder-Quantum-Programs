@@ -69,4 +69,6 @@ python levels/L6_variational_hybrid/L6_06_barren_plateau/qiskit_impl.py
 Change `LAYERS` from 6 to 2. Predict first: does the global-cost variance still fall as fast with n? Then run it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Gradients of random circuits vanish as the number of qubits grows.
+- Bug to watch for: the random generator is re-created with the same seed for every sample, so all 80 "random" circuits are the same circuit.
+- Testing: the bug produces exactly the result the demo expects. When a result confirms your hypothesis, check the inputs (are the samples really random?) and a control case (local cost, small n).

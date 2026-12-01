@@ -70,4 +70,6 @@ python levels/L6_variational_hybrid/L6_02_parameter_shift_gradient/qiskit_impl.p
 Fix the bug without changing s = π/4: what should the divisor be? Then try s = 0.01. Is it still exact, and what would go wrong with shot noise?
 
 ## What I learned
-_(Write your own notes here.)_
+- Exact gradients of a circuit from shifted circuit runs.
+- Bug to watch for: the shift is π/4 but the divisor stays 2. The divisor should be 2·sin(π/4), so every gradient is 0.707× too small.
+- Testing: "the optimiser converged" is a weak oracle for a gradient. A wrongly scaled gradient behaves like a smaller learning rate. Check the gradient values directly.

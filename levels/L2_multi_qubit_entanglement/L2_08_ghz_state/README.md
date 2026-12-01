@@ -65,4 +65,6 @@ For n = 3 you get 000 and 110: still 50/50 and still "random-looking", so you ha
 Build GHZ a different way: H on qubit 0, then CNOTs **all from qubit 0** (0→1, 0→2, …). Is the state the same? Both versions have depth n. Can you get lower depth for n = 4? (Hint: once qubit 1 is set, it can be a control too, in parallel with qubit 0.)
 
 ## What I learned
-_(Write your own notes here.)_
+- Many-qubit entanglement.
+- Bug to watch for: the loop runs `range(n - 2)` instead of `range(n - 1)`, a classic off-by-one.
+- On IBM hardware GHZ-5 (4 CNOTs) was noisier than GHZ-3 (2 CNOTs): 0.935 vs 0.961 all-equal.

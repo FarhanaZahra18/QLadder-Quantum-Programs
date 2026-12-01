@@ -71,4 +71,6 @@ python levels/L6_variational_hybrid/L6_12_quantum_kmeans/qiskit_impl.py
 Change the start centroids to 0.0, 0.1, 0.2. Predict first: does k-means still find the 3 clusters? How many rounds does it need?
 
 ## What I learned
-_(Write your own notes here.)_
+- Clustering with distances measured by a swap test.
+- Bug to watch for: P0 is used directly as |⟨a|b⟩|² (instead of 2·P0 − 1), so every distance is half its true value.
+- Testing: k-means only uses which distance is smallest, so any monotonic error (halving, squaring) is invisible in the clustering. Test the measured quantity itself on known cases.

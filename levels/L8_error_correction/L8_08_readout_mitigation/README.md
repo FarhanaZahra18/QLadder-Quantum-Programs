@@ -98,4 +98,7 @@ python levels/L8_error_correction/L8_08_readout_mitigation/hardware.py
 Make the crosstalk act on the true state 10 instead of 11. Predict first: is the tensored Bell result still exact?
 
 ## What I learned
-_(Write your own notes here.)_
+- Calibrate measurement errors with known states and undo them; full versus tensored calibration.
+- Bug to watch for: mitigation solves with Aᵀ instead of A.
+- Testing: a symmetric test case cannot tell a matrix from its transpose. Real readout errors are asymmetric (|1⟩ decays during measurement), so test with asymmetric ones.
+- On IBM hardware readout mitigation plus ZNE gave the smallest error (0.027 vs 0.108 raw).

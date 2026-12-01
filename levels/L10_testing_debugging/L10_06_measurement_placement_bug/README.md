@@ -67,4 +67,6 @@ python levels/L10_testing_debugging/L10_06_measurement_placement_bug/qiskit_impl
 Move the extra measurement to after the CNOT but before the H. Predict which outcomes stay deterministic, then check.
 
 ## What I learned
-_(Write your own notes here.)_
+- Measurement placement: a measurement too early destroys information, a missing one invents it.
+- Bug to watch for: only q0 is measured at the end; q1 reads as 0.
+- Testing: an unmeasured bit looks like a measured 0. Test inputs where every measured bit must be 1 at least once.

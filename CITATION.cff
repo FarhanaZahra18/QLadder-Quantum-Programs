@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Quantum Programs Dataset: verified programs in Qiskit, PennyLane and Cirq with seeded bugs"
+type: dataset
+authors:
+  - family-names: Zahra
+    given-names: Farhana
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/FarhanaZahra18/quantum-programs-dataset"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - quantum computing
+  - quantum software testing
+  - quantum bugs
+  - Qiskit
+  - PennyLane
+  - Cirq
+  - dataset
+abstract: >-
+  126 verified quantum programs in ten levels, from single-qubit basics to error
+  correction and testing, each implemented in Qiskit, PennyLane and Cirq. Every
+  program has a test suite, a buggy variant with one seeded bug, structural
+  metrics and a README; 25 programs were also run on IBM Quantum hardware.

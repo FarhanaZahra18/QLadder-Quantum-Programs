@@ -87,4 +87,6 @@ All three give the same table of 18 mutants.
 Add a third suite that measures in the X basis on every qubit. Which of the five phase-only survivors does it kill? Predict first.
 
 ## What I learned
-_(Write your own notes here.)_
+- Inject small bugs (mutants) and count how many a test suite catches.
+- Bug to watch for: the score divides by all 18 mutants, including the equivalent one.
+- Testing: an equivalent mutant is not a weakness of the suite. Detect equivalent mutants (here with a unitary check) and leave them out, or the score can never reach 1.

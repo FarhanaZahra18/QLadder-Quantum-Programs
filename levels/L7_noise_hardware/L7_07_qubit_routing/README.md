@@ -98,4 +98,7 @@ python levels/L7_noise_hardware/L7_07_qubit_routing/hardware.py
 Change the device to a ring by adding (3, 0) to `COUPLING`. Predict first: how many SWAPs are needed, and what is the final layout?
 
 ## What I learned
-_(Write your own notes here.)_
+- Insert SWAPs so every two-qubit gate acts on connected qubits, and track where each qubit ends up.
+- Bug to watch for: the control is moved with one SWAP straight to the qubit next to the target, e.g. SWAP(0, 2), but those qubits are not connected.
+- Testing: check the gates the tool added, not only the gates you wrote. A SWAP is a two-qubit gate too.
+- On IBM hardware forgetting the final layout gave a wrong answer (distance 0.49); a good layout mattered more than routing.

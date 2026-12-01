@@ -67,4 +67,5 @@ Eve's interception is a mid-circuit measurement. ⚠️ Qiskit's `StatevectorSam
 What value of S do you get if Alice and Bob share \|Ψ−⟩ instead of \|Φ+⟩? (Hint: E(a, b) changes sign.)
 
 ## What I learned
-_(Write your own notes here.)_
+- Key distribution from Bell pairs, secured by a Bell test.
+- Bug to watch for: Bob is given Alice's angle list. The key rounds now pair *different* angles (~15% errors) and S drops to exactly 2: no violation.

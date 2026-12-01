@@ -82,4 +82,6 @@ python levels/L5_fourier_algorithms/L5_11_qsvt/qiskit_impl.py
 Show that phases (φ, −φ) give P(H) = H for every φ. Then predict the block for phases (π/2, 0, π/2) with `common.qsp_poly` before running it.
 
 ## What I learned
-_(Write your own notes here.)_
+- Polynomials of a block-encoded matrix; qubitization gives Chebyshev polynomials.
+- Bug to watch for: each projector phase is applied as exp(−iφ(2Π − I)). The block becomes P(H) with every eigenvalue's value complex-conjugated.
+- Testing: probabilities and "up to a global phase" checks can't see a conjugated phase. Test the exact block with asymmetric, general phases, not only special ones like all-π/2.

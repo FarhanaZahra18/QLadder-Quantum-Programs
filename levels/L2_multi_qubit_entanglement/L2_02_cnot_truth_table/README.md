@@ -54,4 +54,5 @@ All three put the **control first**. Only Qiskit needs bitstrings reversed (litt
 Apply CNOT twice in a row. What gate do you get? Check with `truth_table`.
 
 ## What I learned
-_(Write your own notes here.)_
+- Controlled flip: target → target XOR control.
+- Bug to watch for: control and target swapped. Input 00 gives the right answer either way, so a test that only tries 00 misses it.
