@@ -6,7 +6,7 @@
 each written in **Qiskit, PennyLane and Cirq**. Every program comes with tests,
 a buggy variant with one seeded bug, structural metrics and a README.
 
-Author: Farhana Zahra · Version 1.0.0 · Licence: MIT (code), CC BY 4.0 (text)
+Author: Farhana Zahra · Version 1.0.1 · Licence: MIT (code), CC BY 4.0 (text)
 
 ## At a glance
 

@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-01
+### Changed
+- Dataset named **QLadder**; repository renamed to `QLadder-Quantum-Programs`.
+- README, CITATION.cff and licence text updated with the new name and URL.
+
 ## [1.0.0] - 2026-12-01
 ### Added
 - 126 programs in 10 levels (L1-L10), each in Qiskit, PennyLane and Cirq.

@@ -1,0 +1,11 @@
+{
+  "title": "QLadder: verified quantum programs in Qiskit, PennyLane and Cirq, with seeded bugs",
+  "upload_type": "dataset",
+  "description": "<p>126 verified quantum programs in ten levels, from single-qubit basics to error correction and testing, each implemented in Qiskit, PennyLane and Cirq. Every program has a test suite, a buggy variant with one seeded bug, structural metrics and a README; 25 programs were also run on IBM Quantum hardware.</p><p>Licences: code under MIT, text and data (READMEs, metadata.csv, hardware counts) under CC BY 4.0.</p>",
+  "creators": [
+    {"name": "Zahra, Farhana"}
+  ],
+  "license": "mit",
+  "keywords": ["quantum computing", "quantum software testing", "quantum bugs", "Qiskit", "PennyLane", "Cirq", "dataset"],
+  "access_right": "open"
+}

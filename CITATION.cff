@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Zahra
     given-names: Farhana
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-01
 repository-code: "https://github.com/FarhanaZahra18/QLadder-Quantum-Programs"
 license:
