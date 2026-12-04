@@ -102,6 +102,9 @@ pytest levels/L4_oracle_algorithms  # one level
 ```
 No IBM account is needed: hardware tests read the stored counts.
 
+## QLadder's Paper Preprint
+https://doi.org/10.20944/preprints202612.0485
+
 ## Licence
 - Code (`*.py`, `tools/`, tests): [MIT](LICENSE)
 - Text and data (READMEs, `metadata.csv`, hardware counts): [CC BY 4.0](LICENSE-CC-BY-4.0)
